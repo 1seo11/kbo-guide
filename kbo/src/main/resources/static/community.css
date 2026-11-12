@@ -1,0 +1,236 @@
+#notice {
+  min-height: 24px;
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+.board-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.board-highlights .card {
+  min-width: 0;
+  margin: 0 0 18px;
+}
+
+.hot-title {
+  color: #fb7185;
+}
+
+.board-link {
+  background: none;
+  border: 0;
+  color: #38bdf8;
+  padding: 0;
+  min-height: auto;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.board-link:hover:enabled {
+  color: #93c5fd;
+  filter: none;
+}
+
+.preview-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.preview-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #1d273b;
+  padding: 12px 4px;
+  font-size: 13.5px;
+  transition: background 0.12s;
+}
+
+.preview-list li:hover {
+  background: #1f2b42;
+}
+
+.preview-list .preview-title {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 800;
+  color: #93c5fd;
+  background: #1e2d4a;
+  padding: 2px 7px;
+  border-radius: 4px;
+  min-width: 48px;
+  text-align: center;
+}
+
+.like-total {
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.preview-title,
+.post-title-link {
+  border: 0;
+  background: none;
+  color: #f1f5f9;
+  padding: 0;
+  min-height: 24px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.preview-title:hover:enabled,
+.post-title-link:hover:enabled {
+  color: #38bdf8;
+  filter: none;
+}
+
+.post-table {
+  margin-top: 20px;
+}
+
+.post-title-link {
+  max-width: 560px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+}
+
+.board-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.board-tabs [aria-pressed=true] {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border-color: #60a5fa;
+  color: #fff;
+}
+
+.stack-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+}
+
+.stack-form label {
+  width: 100%;
+}
+
+.stack-form button {
+  align-self: flex-end;
+}
+
+.stack-form textarea,
+.comment-edit textarea {
+  font: inherit;
+  resize: vertical;
+  border: 1px solid #2b3a57;
+  border-radius: 8px;
+  padding: 12px;
+  line-height: 1.65;
+  width: 100%;
+  background: #0d131f;
+  color: #f1f5f9;
+}
+
+.prose {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.85;
+  padding: 20px 0;
+  min-height: 120px;
+  color: #e2e8f0;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  padding: 16px 0;
+  border-bottom: 1px solid #1d273b;
+}
+
+#post-title {
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+#post-detail .toolbar {
+  align-items: start;
+}
+
+.comment {
+  padding: 18px 0;
+  border-bottom: 1px solid #1d273b;
+}
+
+.comment p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin: 8px 0;
+}
+
+.comment .toolbar {
+  margin: 0;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.comment-actions button {
+  font-size: 12px;
+  min-height: 32px;
+  padding: 4px 12px;
+}
+
+.comment-edit {
+  margin-top: 12px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empty {
+  color: #94a3b8;
+  padding: 25px 0;
+  text-align: center;
+}
+
+@media (max-width: 750px) {
+  .board-highlights {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .post-title-link {
+    max-width: 240px;
+  }
+  .post-table {
+    min-width: 620px;
+  }
+  .comment .toolbar {
+    align-items: start;
+  }
+  .preview-title {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,9 @@
+﻿check,status,count,detail
+source_copy_sha256_match,passed,33264,
+2026_player_seasons,passed,591,expected=591
+2026_performance_scored,passed,245,expected=245
+2026_value_scored,passed,207,expected=207
+2026_value_held_among_scored,passed,38,expected=38
+copied_package_data_tests,passed,45,python unittest discover executed in copied package
+required_deliverables_present,passed,5,
+portable_launcher_java21_detection,passed,1,Java discovery and version detection executed; no duplicate server started

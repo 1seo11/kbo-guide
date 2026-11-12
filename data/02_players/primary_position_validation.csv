@@ -1,0 +1,5 @@
+﻿check,status,count
+primary_position_decisions,passed,1765
+pitcher_outs_exact_matches_previous_totals,passed,861
+pitcher_outs_cross_source_discrepancies,review_required,7
+league_nine_positions_equal_outs,passed,3

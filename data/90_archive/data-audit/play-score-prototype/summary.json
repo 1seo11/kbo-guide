@@ -1,0 +1,33 @@
+{
+  "player_role_seasons": 2016,
+  "preview_scored": 624,
+  "two_strike_by_season": {
+    "2024": {
+      "opportunities": 29216,
+      "successes": 8027
+    },
+    "2025": {
+      "opportunities": 28718,
+      "successes": 7505
+    },
+    "2026": {
+      "opportunities": 29110,
+      "successes": 7793
+    }
+  },
+  "excluded_pa_reasons": {
+    "ambiguous_segment": 208,
+    "intentional_walk_after_pitches": 182,
+    "restricted_game": 406,
+    "nonconsecutive_pitch_numbers": 311
+  },
+  "official_batter_rows": 1148,
+  "official_pitcher_rows": 868,
+  "final_scores_published": 0,
+  "tiers_published": 0,
+  "source_hashes": {
+    "2026_pitch_by_pitch_ALL_v36.csv": "14d83a569586b5bf6b88f0db747b27e87fb739577cb62252c85ac56e83680f98",
+    "2025_pitch_by_pitch_ALL_v33.csv": "35932149f631892449d6713b64eabfe7070df7159c68fc892be82ab4272195ce",
+    "2024_pitch_by_pitch_ALL_v36.csv": "78ec4b085b2d8ae3622b6666c427f45857d15b6a6ee880724ad9d035d039a470"
+  }
+}

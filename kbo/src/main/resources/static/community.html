@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>크보가이드 · 팬 커뮤니티</title>
+  <link rel="stylesheet" href="/viewer.css">
+  <link rel="stylesheet" href="/community.css">
+  <script src="/community.js" defer></script>
+</head>
+<body>
+  <nav class="ps-nav" aria-label="주 메뉴">
+    <div class="ps-nav-inner">
+      <div class="ps-brand-group">
+        <a class="brand" href="/">크보<span>가이드</span></a>
+        <div class="ps-nav-links">
+          <a href="/data-players.html">선수 가성비·티어</a>
+          <a href="/">메인 홈</a>
+          <a href="/community.html" aria-current="page">커뮤니티</a>
+          <a href="/account.html">내 계정</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">KBO GUIDE · FAN COMMUNITY</p>
+        <h1>야구 이야기, 한곳에서</h1>
+        <p class="muted">모든 구단의 팬이 함께하는 자유게시판</p>
+      </div>
+      <button id="write" type="button">✏️ 새 글쓰기</button>
+    </header>
+
+    <p id="identity" class="muted"></p>
+    <p id="notice" role="status" aria-live="polite"></p>
+
+    <div class="board-highlights">
+      <section class="card">
+        <div class="toolbar">
+          <h2>최신글</h2>
+          <button type="button" class="board-link" data-sort="latest">전체 보기 →</button>
+        </div>
+        <ul id="latest-preview" class="preview-list"></ul>
+      </section>
+      <section class="card">
+        <div class="toolbar">
+          <h2 class="hot-title">🔥 HOT 게시판</h2>
+          <button type="button" class="board-link" data-sort="hot">전체 보기 →</button>
+        </div>
+        <ul id="hot-preview" class="preview-list"></ul>
+        <p class="muted small" style="margin-top:10px">최근 7일 작성 · 좋아요 3개 이상 · 좋아요 많은 순</p>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="toolbar">
+        <h2 id="board-title">자유게시판 · 최신글</h2>
+        <div class="board-tabs">
+          <button type="button" class="secondary" data-sort="latest">최신글</button>
+          <button type="button" class="secondary" data-sort="hot">HOT</button>
+        </div>
+      </div>
+
+      <form id="search-form">
+        <label class="search">제목·내용 검색<input name="q" maxlength="100" placeholder="함께 나누고 싶은 야구 이야기"></label>
+        <label>구단 태그<select name="team" id="team-filter"><option value="">모든 구단</option></select></label>
+        <button type="submit">검색</button>
+      </form>
+
+      <div class="table-scroll">
+        <table class="post-table">
+          <thead>
+            <tr><th>태그</th><th>제목 [댓글]</th><th>작성자</th><th>좋아요</th><th>작성일</th></tr>
+          </thead>
+          <tbody id="post-list"></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button id="prev" type="button" class="secondary">이전</button>
+        <span id="pages"></span>
+        <button id="next" type="button" class="secondary">다음</button>
+      </div>
+    </section>
+
+    <section id="editor" class="card" hidden>
+      <div class="toolbar">
+        <h2 id="editor-title">새 글 작성</h2>
+        <button type="button" id="cancel-edit" class="secondary">취소</button>
+      </div>
+      <form id="post-form" class="stack-form">
+        <label>구단 태그<select id="post-team" name="team"><option value="">자유 · 공통 이야기</option></select></label>
+        <label>제목<input name="title" required maxlength="120" placeholder="제목 (최대 120자)"></label>
+        <label>내용<textarea name="content" required maxlength="10000" rows="9" placeholder="팬들과 나누고 싶은 이야기를 적어 주세요."></textarea></label>
+        <button type="submit">저장</button>
+      </form>
+    </section>
+
+    <article id="post-detail" class="card" hidden>
+      <div class="toolbar">
+        <h2 id="post-title"></h2>
+        <button id="close-post" type="button" class="secondary">닫기</button>
+      </div>
+      <p id="post-meta" class="muted small"></p>
+      <div id="post-content" class="prose"></div>
+      <div class="post-actions">
+        <button type="button" id="like">좋아요</button>
+        <button type="button" id="edit-post" class="secondary" hidden>수정</button>
+        <button type="button" id="delete-post" class="secondary" hidden>삭제</button>
+      </div>
+      <h3 id="comments-title">댓글</h3>
+      <p id="comment-login" class="muted">댓글 작성은 <a href="/account.html" style="color:#38bdf8;text-decoration:underline">로그인</a> 후 가능합니다.</p>
+      <form id="comment-form" class="stack-form" hidden>
+        <label>댓글<textarea name="content" required maxlength="2000" rows="3" placeholder="서로 존중하며 의견을 나눠 주세요."></textarea></label>
+        <button type="submit">댓글 등록</button>
+      </form>
+      <div id="comment-list"></div>
+      <div class="pagination">
+        <button id="comment-prev" type="button" class="secondary">이전 댓글</button>
+        <span id="comment-pages"></span>
+        <button id="comment-next" type="button" class="secondary">다음 댓글</button>
+      </div>
+    </article>
+
+    <footer class="ps-footer">
+      <strong>크보가이드</strong>
+      <span>야구를 더 쉽게, 팬들과 더 가깝게.</span>
+    </footer>
+  </main>
+</body>
+</html>
+
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">KBO GUIDE · FAN COMMUNITY</p>
+        <h1>야구 이야기, 한곳에서</h1>
+        <p class="muted">모든 구단의 팬이 함께하는 자유게시판</p>
+      </div>
+      <button id="write" type="button">✏️ 새 글쓰기</button>
+    </header>
+
+    <p id="identity" class="muted"></p>
+    <p id="notice" role="status" aria-live="polite"></p>
+
+    <div class="board-highlights">
+      <section class="card">
+        <div class="toolbar">
+          <h2>최신글</h2>
+          <button type="button" class="board-link" data-sort="latest">전체 보기 →</button>
+        </div>
+        <ul id="latest-preview" class="preview-list"></ul>
+      </section>
+      <section class="card">
+        <div class="toolbar">
+          <h2 class="hot-title">🔥 HOT 게시판</h2>
+          <button type="button" class="board-link" data-sort="hot">전체 보기 →</button>
+        </div>
+        <ul id="hot-preview" class="preview-list"></ul>
+        <p class="muted small" style="margin-top:10px">최근 7일 작성 · 좋아요 3개 이상 · 좋아요 많은 순</p>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="toolbar">
+        <h2 id="board-title">자유게시판 · 최신글</h2>
+        <div class="board-tabs">
+          <button type="button" class="secondary" data-sort="latest">최신글</button>
+          <button type="button" class="secondary" data-sort="hot">HOT</button>
+        </div>
+      </div>
+
+      <form id="search-form">
+        <label class="search">제목·내용 검색<input name="q" maxlength="100" placeholder="함께 나누고 싶은 야구 이야기"></label>
+        <label>구단 태그<select name="team" id="team-filter"><option value="">모든 구단</option></select></label>
+        <button type="submit">검색</button>
+      </form>
+
+      <div class="table-scroll">
+        <table class="post-table">
+          <thead>
+            <tr><th>태그</th><th>제목 [댓글]</th><th>작성자</th><th>좋아요</th><th>작성일</th></tr>
+          </thead>
+          <tbody id="post-list"></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button id="prev" type="button" class="secondary">이전</button>
+        <span id="pages"></span>
+        <button id="next" type="button" class="secondary">다음</button>
+      </div>
+    </section>
+
+    <section id="editor" class="card" hidden>
+      <div class="toolbar">
+        <h2 id="editor-title">새 글 작성</h2>
+        <button type="button" id="cancel-edit" class="secondary">취소</button>
+      </div>
+      <form id="post-form" class="stack-form">
+        <label>구단 태그<select id="post-team" name="team"><option value="">자유 · 공통 이야기</option></select></label>
+        <label>제목<input name="title" required maxlength="120" placeholder="제목 (최대 120자)"></label>
+        <label>내용<textarea name="content" required maxlength="10000" rows="9" placeholder="팬들과 나누고 싶은 이야기를 적어 주세요."></textarea></label>
+        <button type="submit">저장</button>
+      </form>
+    </section>
+
+    <article id="post-detail" class="card" hidden>
+      <div class="toolbar">
+        <h2 id="post-title"></h2>
+        <button id="close-post" type="button" class="secondary">닫기</button>
+      </div>
+      <p id="post-meta" class="muted small"></p>
+      <div id="post-content" class="prose"></div>
+      <div class="post-actions">
+        <button type="button" id="like">좋아요</button>
+        <button type="button" id="edit-post" class="secondary" hidden>수정</button>
+        <button type="button" id="delete-post" class="secondary" hidden>삭제</button>
+      </div>
+      <h3 id="comments-title">댓글</h3>
+      <p id="comment-login" class="muted">댓글 작성은 <a href="/account.html" style="color:#38bdf8;text-decoration:underline">로그인</a> 후 가능합니다.</p>
+      <form id="comment-form" class="stack-form" hidden>
+        <label>댓글<textarea name="content" required maxlength="2000" rows="3" placeholder="서로 존중하며 의견을 나눠 주세요."></textarea></label>
+        <button type="submit">댓글 등록</button>
+      </form>
+      <div id="comment-list"></div>
+      <div class="pagination">
+        <button id="comment-prev" type="button" class="secondary">이전 댓글</button>
+        <span id="comment-pages"></span>
+        <button id="comment-next" type="button" class="secondary">다음 댓글</button>
+      </div>
+    </article>
+
+    <footer class="ps-footer">
+      <strong>크보가이드</strong>
+      <span>야구를 더 쉽게, 팬들과 더 가깝게.</span>
+    </footer>
+  </main>
+</body>
+</html>
+

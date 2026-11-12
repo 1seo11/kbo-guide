@@ -1,0 +1,7490 @@
+[
+  {
+    "player_id": "398713b5-bf2f-5e7a-bf69-a8189ab67b01",
+    "name": "페라자",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 28,
+      "0.2": 28,
+      "0.3": 31
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "62c1aecc-b5e0-5e06-94b2-0cd9fc69fe80",
+    "name": "안치홍",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 49,
+      "0.2": 52,
+      "0.3": 57
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "7e96fa57-4e27-5ab0-b9c2-28171fe4a6b7",
+    "name": "노시환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 42,
+      "0.2": 57,
+      "0.3": 66
+    },
+    "rank_range": 24
+  },
+  {
+    "player_id": "53bcd91a-8a74-5a03-a314-9e1569abb731",
+    "name": "채은성",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 33,
+      "0.2": 34,
+      "0.3": 34
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "73a0c48d-431e-5485-85c7-3232086df02a",
+    "name": "문현빈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 83,
+      "0.2": 87,
+      "0.3": 95
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "d3fb77dd-36d2-5f76-bbb4-35e6e29250c5",
+    "name": "김태연",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 48,
+      "0.2": 49,
+      "0.3": 52
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "07f015fe-151c-5d57-9c6c-b0bb703f04e5",
+    "name": "최재훈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 100,
+      "0.2": 91,
+      "0.3": 82
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "511c228d-7a5c-5205-b13d-0a2bd52583af",
+    "name": "박해민",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 127,
+      "0.2": 125,
+      "0.3": 117
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "6ff7923d-3f0a-5186-9d6f-d15a1a00ba2c",
+    "name": "홍창기",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 10,
+      "0.2": 10,
+      "0.3": 5
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "5eb73d33-9d88-5359-8f70-3aa70b49c86a",
+    "name": "김현수",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 62,
+      "0.2": 63,
+      "0.3": 62
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "86c22b52-bea8-5cee-b93b-9593307d1a0f",
+    "name": "오스틴",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 6,
+      "0.2": 6,
+      "0.3": 7
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "5d65b39a-c7fb-580f-9df2-a96f062485f4",
+    "name": "구본혁",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 128,
+      "0.2": 126,
+      "0.3": 121
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "33cf1b61-2b84-5a84-a73a-3c9790fd52bf",
+    "name": "오지환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 72,
+      "0.2": 72,
+      "0.3": 70
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "cb3846f4-467f-5918-8739-f85a5573142c",
+    "name": "문보경",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 11,
+      "0.2": 12,
+      "0.3": 12
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "e81ca800-2652-5dee-8739-d2a11be1682b",
+    "name": "박동원",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 39,
+      "0.2": 44,
+      "0.3": 49
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "9d3f9ee5-1fa6-573f-9676-6c3ccb9d662f",
+    "name": "허도환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 121,
+      "0.2": 122,
+      "0.3": 119
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "0ebe556e-6730-5b66-a212-e52730f47657",
+    "name": "문성주",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 51,
+      "0.2": 38,
+      "0.3": 36
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "c7c9aad0-5e68-56cc-81e7-0114c9a7dced",
+    "name": "신민재",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 61,
+      "0.2": 42,
+      "0.3": 32
+    },
+    "rank_range": 29
+  },
+  {
+    "player_id": "22cc18d7-465a-57e9-8437-cc79cb81cfc3",
+    "name": "윤동희",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 22,
+      "0.2": 18,
+      "0.3": 15
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "b1ea7ca2-0c4f-5bf8-8e79-c98e14baecb2",
+    "name": "고승민",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 30,
+      "0.2": 33,
+      "0.3": 35
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "81fedb1e-3749-5726-a4c7-9f7ab8b7a205",
+    "name": "레이예스",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 9,
+      "0.2": 8,
+      "0.3": 8
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "a1fa6b89-7425-5062-b841-b05f34822c9e",
+    "name": "전준우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 25,
+      "0.2": 25,
+      "0.3": 23
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "ca342e6d-610f-529b-947f-17fd9a25faea",
+    "name": "황성빈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 40,
+      "0.2": 41,
+      "0.3": 44
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "fbf27ae0-2266-5c1e-aea5-8734cfe2cf0c",
+    "name": "나승엽",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 17,
+      "0.2": 16,
+      "0.3": 17
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "ef3a9bad-45ab-50a7-a4de-94539f6a41ab",
+    "name": "박승욱",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 114,
+      "0.2": 112,
+      "0.3": 112
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "25d5b743-894f-523c-90d2-c60c5cde353f",
+    "name": "최지훈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 74,
+      "0.2": 78,
+      "0.3": 83
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "ce3b8ed6-811b-5c1b-8ce2-ed1a394464b7",
+    "name": "추신수",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 63,
+      "0.2": 61,
+      "0.3": 59
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "51c02b5a-f62f-59bc-8388-8be484739c9c",
+    "name": "하재훈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 109,
+      "0.2": 119,
+      "0.3": 126
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "0e21c2cb-c675-5133-a956-846320badf3e",
+    "name": "최정",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 5,
+      "0.2": 5,
+      "0.3": 4
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "e64cf39d-99e4-5f15-aa39-49fd0a527d16",
+    "name": "한유섬",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 79,
+      "0.2": 86,
+      "0.3": 97
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "111e6a20-addc-5b95-bcde-72968383e82d",
+    "name": "에레디아",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 8,
+      "0.2": 9,
+      "0.3": 11
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "45613f8a-057c-5220-8c5b-612e981f89fd",
+    "name": "박성한",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 44,
+      "0.2": 39,
+      "0.3": 39
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "1d11fd5d-1b94-5f35-9507-44c51acc3961",
+    "name": "오태곤",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 60,
+      "0.2": 66,
+      "0.3": 68
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "441be7a8-d24f-5175-8007-94b1f497f3cc",
+    "name": "이지영",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 131,
+      "0.2": 130,
+      "0.3": 129
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "69919602-6fb7-5fc0-8e44-98f617799562",
+    "name": "김성현",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 110,
+      "0.2": 106,
+      "0.3": 99
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "3d80617f-00c1-5bbb-8891-76104e1f5e8e",
+    "name": "정수빈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 94,
+      "0.2": 82,
+      "0.3": 71
+    },
+    "rank_range": 23
+  },
+  {
+    "player_id": "8c8cfa9f-2174-5c0d-9014-7f82c67fce0b",
+    "name": "라모스",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 35,
+      "0.2": 35,
+      "0.3": 41
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "5f12e4a9-a285-50ca-967c-360ff138ddc0",
+    "name": "양의지",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 23,
+      "0.2": 22,
+      "0.3": 22
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d13bcf4a-875c-52a9-84e1-4da7a2bdb89b",
+    "name": "김재환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 16,
+      "0.2": 17,
+      "0.3": 20
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "f00d4bbe-a93f-5cfa-beb3-e58515f88d65",
+    "name": "양석환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 38,
+      "0.2": 43,
+      "0.3": 45
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "9209b258-5bb4-5d8b-b952-1cacd834458d",
+    "name": "강승호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 50,
+      "0.2": 64,
+      "0.3": 69
+    },
+    "rank_range": 19
+  },
+  {
+    "player_id": "d6b030f7-b61f-5160-b8f0-35b48d046974",
+    "name": "허경민",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 34,
+      "0.2": 32,
+      "0.3": 28
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "8c6dfff9-3467-5b57-978e-54961414ee3c",
+    "name": "박준영",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 90,
+      "0.2": 101,
+      "0.3": 107
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "ff861d64-1fd3-530b-a6aa-5ef80262e813",
+    "name": "박민우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 21,
+      "0.2": 20,
+      "0.3": 19
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "81673b73-b6ab-5547-981e-a7dc6ce50a3a",
+    "name": "권희동",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 15,
+      "0.2": 11,
+      "0.3": 10
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "dbe3a4ee-1359-5ceb-8e05-592ddb66ee22",
+    "name": "손아섭",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 111,
+      "0.2": 120,
+      "0.3": 125
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "003863cb-204c-59cf-b690-86db6779ec07",
+    "name": "천재환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 82,
+      "0.2": 84,
+      "0.3": 88
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "3205c0fe-1612-5c73-9f3e-8faf33c5526a",
+    "name": "데이비슨",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 4,
+      "0.2": 4,
+      "0.3": 6
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "4e6d5649-9c87-55c3-972e-98f71949c1a8",
+    "name": "박건우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 12,
+      "0.2": 15,
+      "0.3": 16
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "0c786978-b465-5752-a684-5f5c9d3217d1",
+    "name": "김성욱",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 134,
+      "0.2": 136,
+      "0.3": 136
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "d7628dd7-a2ac-55bb-8189-5ada3ca6f40b",
+    "name": "서호철",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 101,
+      "0.2": 94,
+      "0.3": 89
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "65aadd82-4c30-56a2-b8cc-fddd9e8997af",
+    "name": "김형준",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 137,
+      "0.2": 137,
+      "0.3": 138
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "0a1329a3-873c-524a-81aa-32cd38d8c02b",
+    "name": "김주원",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 69,
+      "0.2": 65,
+      "0.3": 50
+    },
+    "rank_range": 19
+  },
+  {
+    "player_id": "db3fa21e-88fe-59fa-bca3-7154d5034777",
+    "name": "김지찬",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 54,
+      "0.2": 56,
+      "0.3": 60
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "74d26b87-a6a1-5da8-9011-0a29d442ce63",
+    "name": "구자욱",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 2,
+      "0.2": 2,
+      "0.3": 2
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "ef719eaa-f7e3-5296-9bea-89dae08501f9",
+    "name": "김헌곤",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 55,
+      "0.2": 50,
+      "0.3": 47
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "edcfdce1-1adf-5269-a508-072cf83d23b2",
+    "name": "맥키넌",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 64,
+      "0.2": 55,
+      "0.3": 46
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "7dcfc85e-1ee8-5881-b7f6-98d05a95c12d",
+    "name": "강민호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 26,
+      "0.2": 27,
+      "0.3": 26
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "cb234e64-b699-597d-bd58-faf6ab6298d6",
+    "name": "오재일",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 87,
+      "0.2": 93,
+      "0.3": 94
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "c88efe7a-7375-58dc-ac21-ea4a122a7192",
+    "name": "김현준",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 133,
+      "0.2": 133,
+      "0.3": 135
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "6cc0ba8c-06f4-5b65-aaed-d2a27fb6c47a",
+    "name": "류지혁",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 123,
+      "0.2": 113,
+      "0.3": 103
+    },
+    "rank_range": 20
+  },
+  {
+    "player_id": "19bb50c2-9096-5c89-8601-2ae0aecd1994",
+    "name": "전병우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 80,
+      "0.2": 79,
+      "0.3": 81
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "fdad02a0-df49-5ae2-a2b5-18df8b4cf780",
+    "name": "김영웅",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 53,
+      "0.2": 67,
+      "0.3": 80
+    },
+    "rank_range": 27
+  },
+  {
+    "player_id": "e0d91903-1fd6-50de-8db5-86fd166fe954",
+    "name": "배정대",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 84,
+      "0.2": 83,
+      "0.3": 84
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "b51fbdfe-3373-5cfb-8646-51e956fad625",
+    "name": "김민혁",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 32,
+      "0.2": 31,
+      "0.3": 29
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "11f9eb75-c04b-54c0-a307-54849ccf92a5",
+    "name": "로하스",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 3,
+      "0.2": 3,
+      "0.3": 3
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "47259c0f-f4ad-59c9-aa38-1b0b68d20287",
+    "name": "박병호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 67,
+      "0.2": 71,
+      "0.3": 77
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "f8a50425-968c-5bcf-919b-2d4908229555",
+    "name": "강백호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 24,
+      "0.2": 23,
+      "0.3": 24
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "15622c70-cbfa-51d3-a116-71e6c9e312e1",
+    "name": "황재균",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 130,
+      "0.2": 132,
+      "0.3": 133
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "bb8200e0-afb7-5a81-9173-2be5d8fd7e94",
+    "name": "장성우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 37,
+      "0.2": 36,
+      "0.3": 38
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "8eaa9d6a-61bb-506f-b147-9f757ea3e0f9",
+    "name": "천성호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 96,
+      "0.2": 102,
+      "0.3": 105
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "60875bf6-b69d-5397-b4cb-b69ed2d41b33",
+    "name": "김상수",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 89,
+      "0.2": 85,
+      "0.3": 78
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "46506e1b-e21f-5d0e-98ba-9ab7f5622ded",
+    "name": "김혜성",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 27,
+      "0.2": 26,
+      "0.3": 25
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "c7c7cb12-21af-529c-bed8-8218f737e8af",
+    "name": "도슨",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 13,
+      "0.2": 13,
+      "0.3": 13
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "b47dead9-de57-533c-b43c-70f87801b588",
+    "name": "최주환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 116,
+      "0.2": 109,
+      "0.3": 102
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "e6465442-4652-5bfa-8824-8e733710b603",
+    "name": "김휘집",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 95,
+      "0.2": 98,
+      "0.3": 101
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "ff2a2995-ade4-5fcd-b17e-a0f919bfcf1e",
+    "name": "송성문",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 7,
+      "0.2": 7,
+      "0.3": 9
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "e965f89c-cda9-5227-bc49-9a72252af1e4",
+    "name": "변상권",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 122,
+      "0.2": 123,
+      "0.3": 123
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2b0125ce-02c5-5233-867b-27a731e5b165",
+    "name": "고영우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 129,
+      "0.2": 129,
+      "0.3": 131
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "7fca1b98-0bf3-58ad-b72b-bb8fb50b1932",
+    "name": "박찬호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 85,
+      "0.2": 81,
+      "0.3": 76
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "ed7043ee-3dae-5bee-8d66-a8603b2691bb",
+    "name": "김도영",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 1,
+      "0.2": 1,
+      "0.3": 1
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "77146376-d114-5333-8c3c-23b96370bf97",
+    "name": "소크라테스",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 14,
+      "0.2": 14,
+      "0.3": 14
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "bf92c664-e481-5cf4-af7f-562d6ae24c9c",
+    "name": "최형우",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 20,
+      "0.2": 19,
+      "0.3": 18
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "773bd42f-d503-5e73-9a74-09f428704d2c",
+    "name": "이창진",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 75,
+      "0.2": 70,
+      "0.3": 64
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "301ba598-f733-5396-b99f-c8932747ba2c",
+    "name": "김선빈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 31,
+      "0.2": 30,
+      "0.3": 30
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "a7d15383-4ff5-528e-8a94-9942d87d1deb",
+    "name": "이우성",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 71,
+      "0.2": 68,
+      "0.3": 67
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "69412bed-1fd8-5603-9cd2-3898873bce8c",
+    "name": "김태군",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 91,
+      "0.2": 88,
+      "0.3": 86
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "aa6f9265-6133-5a4c-8383-2f5a164d24dd",
+    "name": "최원준",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 47,
+      "0.2": 40,
+      "0.3": 40
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "2436413d-60e4-5b91-b250-7d2c75ad2ec4",
+    "name": "최인호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 65,
+      "0.2": 59,
+      "0.3": 53
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "3552f253-aa2d-5d52-85d3-60723514457e",
+    "name": "이원석",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 113,
+      "0.2": 111,
+      "0.3": 108
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "f399dadb-fb8e-5fbe-bf7c-e8223fe52897",
+    "name": "이도윤",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 126,
+      "0.2": 124,
+      "0.3": 118
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "4dd3997d-a1af-50fe-984f-c4d956756df6",
+    "name": "이재원",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 119,
+      "0.2": 121,
+      "0.3": 120
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2371b523-3099-5a92-8b44-e391c9dd0e63",
+    "name": "정보근",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 125,
+      "0.2": 128,
+      "0.3": 127
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "f773bb05-6119-5c46-a3c5-0922b5e69bc8",
+    "name": "고명준",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 124,
+      "0.2": 127,
+      "0.3": 128
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "b5169ac0-ad71-522e-90e5-771cdf427679",
+    "name": "박지환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 104,
+      "0.2": 105,
+      "0.3": 106
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "6e890a8e-cbdb-5224-905d-542d7517091e",
+    "name": "조수행",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 136,
+      "0.2": 135,
+      "0.3": 130
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "60cea393-c69e-5f01-b157-affff6b91415",
+    "name": "최정원",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 76,
+      "0.2": 75,
+      "0.3": 72
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "bbfa2b1c-b570-5932-bc95-b0fdeeb51448",
+    "name": "박세혁",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 93,
+      "0.2": 92,
+      "0.3": 90
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "559163a7-9cd0-5b10-a81d-a8cb08756731",
+    "name": "이성규",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 36,
+      "0.2": 48,
+      "0.3": 56
+    },
+    "rank_range": 20
+  },
+  {
+    "player_id": "55ea800d-8050-5d97-9d25-dc85ee273cd3",
+    "name": "안주형",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 132,
+      "0.2": 131,
+      "0.3": 132
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "1e32c3a3-c32f-50f9-abe5-4af2149f3696",
+    "name": "문상철",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 56,
+      "0.2": 51,
+      "0.3": 51
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "62834872-e10a-5467-8d32-979e50ab9f4b",
+    "name": "신본기",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 73,
+      "0.2": 76,
+      "0.3": 75
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "8b2b6ef5-dad8-5b75-819b-2b46c4b6bbd1",
+    "name": "서건창",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 43,
+      "0.2": 37,
+      "0.3": 37
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "cbf06498-93a3-507f-b633-5386f4da1b3f",
+    "name": "박수종",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 102,
+      "0.2": 97,
+      "0.3": 96
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "19b635bf-aecb-5fd9-9eb5-21584891ea5d",
+    "name": "김재현",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 138,
+      "0.2": 138,
+      "0.3": 137
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "643c38d8-d416-51d3-a0cb-4cc483e2a465",
+    "name": "이원석",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 99,
+      "0.2": 96,
+      "0.3": 92
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "b76378bf-8b67-5eff-960c-c441c0c96dcf",
+    "name": "도태훈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 120,
+      "0.2": 118,
+      "0.3": 111
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "8bf4ef0a-e25d-5f07-9ecf-9c6ff3338675",
+    "name": "한준수",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 45,
+      "0.2": 46,
+      "0.3": 43
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "03eb4328-42cb-5f3f-972c-2fdf40b05ed5",
+    "name": "손호영",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 19,
+      "0.2": 24,
+      "0.3": 27
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "54af5600-bc8e-5cf2-a438-7d1d296af7ad",
+    "name": "조용호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 118,
+      "0.2": 116,
+      "0.3": 116
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "91e91d25-6b24-529c-9797-2566c0e21d28",
+    "name": "이학주",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 78,
+      "0.2": 77,
+      "0.3": 79
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "c196493f-864d-545f-abfd-8875dbce502b",
+    "name": "이주형",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 86,
+      "0.2": 90,
+      "0.3": 91
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "b27fd082-523e-5e3c-8d16-2ebdb856085e",
+    "name": "이정훈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 70,
+      "0.2": 73,
+      "0.3": 74
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "c24ad903-4854-518f-b4ee-9ee498d6b2fc",
+    "name": "이병헌",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 108,
+      "0.2": 108,
+      "0.3": 109
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "84dda268-5964-50d8-bd7c-0273b8d15498",
+    "name": "이진영",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 103,
+      "0.2": 99,
+      "0.3": 98
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "d2f17610-2769-52f4-94da-5ebec74eb263",
+    "name": "김기연",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 92,
+      "0.2": 89,
+      "0.3": 87
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "a7559584-a40f-5a3a-9c8a-f47fd6bf9c54",
+    "name": "황영묵",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 81,
+      "0.2": 74,
+      "0.3": 65
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "030955d3-f597-544d-b27b-f920f5406ceb",
+    "name": "홍종표",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 77,
+      "0.2": 80,
+      "0.3": 85
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "ea77ef9c-d9d7-500d-af1c-d7a50d57f9aa",
+    "name": "이용규",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 58,
+      "0.2": 54,
+      "0.3": 54
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "52253cb8-7697-5347-a32a-e523048deb53",
+    "name": "이재현",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 59,
+      "0.2": 58,
+      "0.3": 58
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "026ab4cc-30e4-55a6-afbc-d405c9a031f2",
+    "name": "김범석",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 98,
+      "0.2": 103,
+      "0.3": 104
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "d6a4a5c5-ad7b-569d-a856-3fbb194dee5a",
+    "name": "김인환",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 117,
+      "0.2": 114,
+      "0.3": 113
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "7e87932a-092a-57fb-9279-1a92b6e4b86e",
+    "name": "장진혁",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 88,
+      "0.2": 100,
+      "0.3": 110
+    },
+    "rank_range": 22
+  },
+  {
+    "player_id": "53a9861c-4451-56d9-b506-ab3ff7709219",
+    "name": "손성빈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 107,
+      "0.2": 110,
+      "0.3": 114
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "cedc3098-202b-5af8-a480-1e7336291c48",
+    "name": "김태진",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 135,
+      "0.2": 134,
+      "0.3": 134
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "59bc5e89-7544-5e87-9e42-dfd9c74d7c3f",
+    "name": "나성범",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 29,
+      "0.2": 29,
+      "0.3": 33
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "ffb41d4b-7f5d-5a14-872f-2b5859c8c2e3",
+    "name": "정준재",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 68,
+      "0.2": 69,
+      "0.3": 73
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "32cc0119-45da-5271-b217-b1e02ccfc839",
+    "name": "김재호",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 66,
+      "0.2": 62,
+      "0.3": 55
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "24321b1a-7128-520b-85f2-b87dec45794e",
+    "name": "오윤석",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 41,
+      "0.2": 47,
+      "0.3": 48
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "915f7f3d-9428-54f9-9ef1-7b2b25451c10",
+    "name": "김민식",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 106,
+      "0.2": 104,
+      "0.3": 100
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "d13dd4f6-126f-573d-a49a-b6c38c81394d",
+    "name": "변우혁",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 52,
+      "0.2": 53,
+      "0.3": 61
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "de65f216-e237-51c2-9668-d1a848d4d8df",
+    "name": "김건희",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 105,
+      "0.2": 107,
+      "0.3": 115
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "e2c2c50b-6b8f-5a9a-abcd-fcbc9cd099bd",
+    "name": "윤정빈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 46,
+      "0.2": 45,
+      "0.3": 42
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "e365f1d9-5345-5f6b-8a94-b6552b68ca39",
+    "name": "박시원",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 112,
+      "0.2": 115,
+      "0.3": 124
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "21b51d7d-779e-54be-850b-3db500727c84",
+    "name": "장재영",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 115,
+      "0.2": 117,
+      "0.3": 122
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "27f68698-2cc5-5801-b0f2-812607bc76c7",
+    "name": "심우준",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 97,
+      "0.2": 95,
+      "0.3": 93
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "a73db574-253c-584a-b3c8-151c82c3cdf1",
+    "name": "제러드",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 18,
+      "0.2": 21,
+      "0.3": 21
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "20c6f5c8-9062-5f14-a775-91f858f3b479",
+    "name": "디아즈",
+    "season": "2024",
+    "role": "batter",
+    "ranks": {
+      "0.1": 57,
+      "0.2": 60,
+      "0.3": 63
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "ff2a2995-ade4-5fcd-b17e-a0f919bfcf1e",
+    "name": "송성문",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 4,
+      "0.2": 3,
+      "0.3": 3
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "fc03d484-701c-5600-8f27-be1d333a1e32",
+    "name": "오선진",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 107,
+      "0.2": 101,
+      "0.3": 96
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "4550368d-0fbd-5440-8e9d-5e4781e515ef",
+    "name": "푸이그",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 111,
+      "0.2": 114,
+      "0.3": 116
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "c196493f-864d-545f-abfd-8875dbce502b",
+    "name": "이주형",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 90,
+      "0.2": 88,
+      "0.3": 81
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "b100bb64-75c9-592e-a5e5-c5f5dba982b6",
+    "name": "카디네스",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 86,
+      "0.2": 91,
+      "0.3": 92
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "b47dead9-de57-533c-b43c-70f87801b588",
+    "name": "최주환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 40,
+      "0.2": 37,
+      "0.3": 36
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "cedc3098-202b-5af8-a480-1e7336291c48",
+    "name": "김태진",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 139,
+      "0.2": 136,
+      "0.3": 131
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "11acee68-2276-5c90-935b-13200a704988",
+    "name": "전태현",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 137,
+      "0.2": 127,
+      "0.3": 115
+    },
+    "rank_range": 22
+  },
+  {
+    "player_id": "f1998385-4e26-5300-a1c9-6ae1fdc986f6",
+    "name": "박주홍",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 120,
+      "0.2": 117,
+      "0.3": 111
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "19b635bf-aecb-5fd9-9eb5-21584891ea5d",
+    "name": "김재현",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 141,
+      "0.2": 141,
+      "0.3": 142
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "db3fa21e-88fe-59fa-bca3-7154d5034777",
+    "name": "김지찬",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 97,
+      "0.2": 90,
+      "0.3": 82
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "83bb767e-b7c0-585b-8723-81d3209b691a",
+    "name": "김성윤",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 9,
+      "0.2": 9,
+      "0.3": 8
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "52253cb8-7697-5347-a32a-e523048deb53",
+    "name": "이재현",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 25,
+      "0.2": 19,
+      "0.3": 19
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "74d26b87-a6a1-5da8-9011-0a29d442ce63",
+    "name": "구자욱",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 5,
+      "0.2": 4,
+      "0.3": 4
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7dcfc85e-1ee8-5881-b7f6-98d05a95c12d",
+    "name": "강민호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 51,
+      "0.2": 59,
+      "0.3": 67
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "20c6f5c8-9062-5f14-a775-91f858f3b479",
+    "name": "디아즈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 1,
+      "0.2": 1,
+      "0.3": 2
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "47259c0f-f4ad-59c9-aa38-1b0b68d20287",
+    "name": "박병호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 52,
+      "0.2": 55,
+      "0.3": 56
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "6cc0ba8c-06f4-5b65-aaed-d2a27fb6c47a",
+    "name": "류지혁",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 118,
+      "0.2": 107,
+      "0.3": 95
+    },
+    "rank_range": 23
+  },
+  {
+    "player_id": "fdad02a0-df49-5ae2-a2b5-18df8b4cf780",
+    "name": "김영웅",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 41,
+      "0.2": 53,
+      "0.3": 74
+    },
+    "rank_range": 33
+  },
+  {
+    "player_id": "ef719eaa-f7e3-5296-9bea-89dae08501f9",
+    "name": "김헌곤",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 136,
+      "0.2": 139,
+      "0.3": 141
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "ca342e6d-610f-529b-947f-17fd9a25faea",
+    "name": "황성빈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 126,
+      "0.2": 123,
+      "0.3": 124
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "e08a723b-0e65-550b-9d63-0edeada5871d",
+    "name": "장두성",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 129,
+      "0.2": 126,
+      "0.3": 126
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "b1ea7ca2-0c4f-5bf8-8e79-c98e14baecb2",
+    "name": "고승민",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 92,
+      "0.2": 84,
+      "0.3": 75
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "fbf27ae0-2266-5c1e-aea5-8734cfe2cf0c",
+    "name": "나승엽",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 84,
+      "0.2": 82,
+      "0.3": 80
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "81fedb1e-3749-5726-a4c7-9f7ab8b7a205",
+    "name": "레이예스",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 10,
+      "0.2": 10,
+      "0.3": 9
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "22cc18d7-465a-57e9-8437-cc79cb81cfc3",
+    "name": "윤동희",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 23,
+      "0.2": 20,
+      "0.3": 20
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "a1fa6b89-7425-5062-b841-b05f34822c9e",
+    "name": "전준우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 28,
+      "0.2": 27,
+      "0.3": 24
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "03eb4328-42cb-5f3f-972c-2fdf40b05ed5",
+    "name": "손호영",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 143,
+      "0.2": 144,
+      "0.3": 143
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "788ee2b5-1ee8-547c-b7dd-cdc6560513e4",
+    "name": "유강남",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 50,
+      "0.2": 44,
+      "0.3": 37
+    },
+    "rank_range": 13
+  },
+  {
+    "player_id": "2371b523-3099-5a92-8b44-e391c9dd0e63",
+    "name": "정보근",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 131,
+      "0.2": 133,
+      "0.3": 129
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "86539edf-895e-5666-8371-ede1bb1c5850",
+    "name": "한태양",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 57,
+      "0.2": 57,
+      "0.3": 54
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "6ff7923d-3f0a-5186-9d6f-d15a1a00ba2c",
+    "name": "홍창기",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 55,
+      "0.2": 47,
+      "0.3": 44
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "c419a7e7-f84a-5b7e-b454-c98b5e01c0b3",
+    "name": "최원영",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 82,
+      "0.2": 79,
+      "0.3": 78
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "5eb73d33-9d88-5359-8f70-3aa70b49c86a",
+    "name": "김현수",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 18,
+      "0.2": 18,
+      "0.3": 18
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "0ebe556e-6730-5b66-a212-e52730f47657",
+    "name": "문성주",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 44,
+      "0.2": 41,
+      "0.3": 39
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "86c22b52-bea8-5cee-b93b-9593307d1a0f",
+    "name": "오스틴",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 3,
+      "0.2": 5,
+      "0.3": 5
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "cb3846f4-467f-5918-8739-f85a5573142c",
+    "name": "문보경",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 14,
+      "0.2": 15,
+      "0.3": 15
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "33cf1b61-2b84-5a84-a73a-3c9790fd52bf",
+    "name": "오지환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 58,
+      "0.2": 61,
+      "0.3": 73
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "8a2bf044-195a-5c9f-a467-f64f58a0740e",
+    "name": "송찬의",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 104,
+      "0.2": 105,
+      "0.3": 104
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "e81ca800-2652-5dee-8739-d2a11be1682b",
+    "name": "박동원",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 33,
+      "0.2": 42,
+      "0.3": 50
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "c20aed1c-437d-5461-b315-0986e710c642",
+    "name": "이주헌",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 76,
+      "0.2": 71,
+      "0.3": 63
+    },
+    "rank_range": 13
+  },
+  {
+    "player_id": "511c228d-7a5c-5205-b13d-0a2bd52583af",
+    "name": "박해민",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 54,
+      "0.2": 45,
+      "0.3": 38
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "5d65b39a-c7fb-580f-9df2-a96f062485f4",
+    "name": "구본혁",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 69,
+      "0.2": 62,
+      "0.3": 57
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "c7c9aad0-5e68-56cc-81e7-0114c9a7dced",
+    "name": "신민재",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 24,
+      "0.2": 16,
+      "0.3": 13
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "c39a70ea-2bc8-5e38-9e4f-20827e4729ed",
+    "name": "김민석",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 149,
+      "0.2": 149,
+      "0.3": 149
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "d13bcf4a-875c-52a9-84e1-4da7a2bdb89b",
+    "name": "김재환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 49,
+      "0.2": 54,
+      "0.3": 55
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "5f12e4a9-a285-50ca-967c-360ff138ddc0",
+    "name": "양의지",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 7,
+      "0.2": 7,
+      "0.3": 7
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "43274fff-1902-536a-bb6e-612a258e1b0d",
+    "name": "케이브",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 17,
+      "0.2": 24,
+      "0.3": 28
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "9209b258-5bb4-5d8b-b952-1cacd834458d",
+    "name": "강승호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 128,
+      "0.2": 138,
+      "0.3": 146
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "f00d4bbe-a93f-5cfa-beb3-e58515f88d65",
+    "name": "양석환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 75,
+      "0.2": 78,
+      "0.3": 85
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "fa0ba643-562f-5791-b53a-a439784c0102",
+    "name": "오명진",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 115,
+      "0.2": 125,
+      "0.3": 135
+    },
+    "rank_range": 20
+  },
+  {
+    "player_id": "dbf0d19a-3c2c-51dc-a987-a412f070244d",
+    "name": "이유찬",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 138,
+      "0.2": 130,
+      "0.3": 122
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "68f84ee7-ae11-55b5-9d89-ac79fe128864",
+    "name": "김인태",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 80,
+      "0.2": 72,
+      "0.3": 62
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "8c6dfff9-3467-5b57-978e-54961414ee3c",
+    "name": "박준영",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 93,
+      "0.2": 93,
+      "0.3": 90
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "3d80617f-00c1-5bbb-8891-76104e1f5e8e",
+    "name": "정수빈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 87,
+      "0.2": 81,
+      "0.3": 70
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "25d5b743-894f-523c-90d2-c60c5cde353f",
+    "name": "최지훈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 78,
+      "0.2": 74,
+      "0.3": 68
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "ffb41d4b-7f5d-5a14-872f-2b5859c8c2e3",
+    "name": "정준재",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 150,
+      "0.2": 147,
+      "0.3": 140
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "111e6a20-addc-5b95-bcde-72968383e82d",
+    "name": "에레디아",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 13,
+      "0.2": 13,
+      "0.3": 16
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "e64cf39d-99e4-5f15-aa39-49fd0a527d16",
+    "name": "한유섬",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 43,
+      "0.2": 50,
+      "0.3": 60
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "441be7a8-d24f-5175-8007-94b1f497f3cc",
+    "name": "이지영",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 124,
+      "0.2": 121,
+      "0.3": 120
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "45613f8a-057c-5220-8c5b-612e981f89fd",
+    "name": "박성한",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 31,
+      "0.2": 25,
+      "0.3": 17
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "1d11fd5d-1b94-5f35-9507-44c51acc3961",
+    "name": "오태곤",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 123,
+      "0.2": 122,
+      "0.3": 121
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "f773bb05-6119-5c46-a3c5-0922b5e69bc8",
+    "name": "고명준",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 70,
+      "0.2": 94,
+      "0.3": 112
+    },
+    "rank_range": 42
+  },
+  {
+    "player_id": "d3fb77dd-36d2-5f76-bbb4-35e6e29250c5",
+    "name": "김태연",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 112,
+      "0.2": 110,
+      "0.3": 106
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "73a0c48d-431e-5485-85c7-3232086df02a",
+    "name": "문현빈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 15,
+      "0.2": 14,
+      "0.3": 14
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2436413d-60e4-5b91-b250-7d2c75ad2ec4",
+    "name": "최인호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 74,
+      "0.2": 73,
+      "0.3": 76
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "de4523a9-573f-53b9-8412-cdc33f6dfd32",
+    "name": "플로리얼",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 46,
+      "0.2": 49,
+      "0.3": 51
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "7e96fa57-4e27-5ab0-b9c2-28171fe4a6b7",
+    "name": "노시환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 11,
+      "0.2": 11,
+      "0.3": 10
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "53bcd91a-8a74-5a03-a314-9e1569abb731",
+    "name": "채은성",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 21,
+      "0.2": 26,
+      "0.3": 30
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "3552f253-aa2d-5d52-85d3-60723514457e",
+    "name": "이원석",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 142,
+      "0.2": 140,
+      "0.3": 133
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "62c1aecc-b5e0-5e06-94b2-0cd9fc69fe80",
+    "name": "안치홍",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 154,
+      "0.2": 153,
+      "0.3": 152
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "a7559584-a40f-5a3a-9c8a-f47fd6bf9c54",
+    "name": "황영묵",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 95,
+      "0.2": 97,
+      "0.3": 98
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "07f015fe-151c-5d57-9c6c-b0bb703f04e5",
+    "name": "최재훈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 38,
+      "0.2": 33,
+      "0.3": 29
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "4dd3997d-a1af-50fe-984f-c4d956756df6",
+    "name": "이재원",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 133,
+      "0.2": 131,
+      "0.3": 127
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "27f68698-2cc5-5801-b0f2-812607bc76c7",
+    "name": "심우준",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 148,
+      "0.2": 150,
+      "0.3": 150
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "f8a50425-968c-5bcf-919b-2d4908229555",
+    "name": "강백호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 26,
+      "0.2": 29,
+      "0.3": 32
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "11f9eb75-c04b-54c0-a307-54849ccf92a5",
+    "name": "로하스",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 48,
+      "0.2": 51,
+      "0.3": 53
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "d6b030f7-b61f-5160-b8f0-35b48d046974",
+    "name": "허경민",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 56,
+      "0.2": 43,
+      "0.3": 34
+    },
+    "rank_range": 22
+  },
+  {
+    "player_id": "b51fbdfe-3373-5cfb-8646-51e956fad625",
+    "name": "김민혁",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 117,
+      "0.2": 108,
+      "0.3": 99
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "bb8200e0-afb7-5a81-9173-2be5d8fd7e94",
+    "name": "장성우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 79,
+      "0.2": 77,
+      "0.3": 77
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "1e32c3a3-c32f-50f9-abe5-4af2149f3696",
+    "name": "문상철",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 89,
+      "0.2": 89,
+      "0.3": 84
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "15622c70-cbfa-51d3-a116-71e6c9e312e1",
+    "name": "황재균",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 81,
+      "0.2": 87,
+      "0.3": 91
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "8eaa9d6a-61bb-506f-b147-9f757ea3e0f9",
+    "name": "천성호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 99,
+      "0.2": 95,
+      "0.3": 88
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "24321b1a-7128-520b-85f2-b87dec45794e",
+    "name": "오윤석",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 94,
+      "0.2": 92,
+      "0.3": 89
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "e0d91903-1fd6-50de-8db5-86fd166fe954",
+    "name": "배정대",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 152,
+      "0.2": 154,
+      "0.3": 154
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "60875bf6-b69d-5397-b4cb-b69ed2d41b33",
+    "name": "김상수",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 88,
+      "0.2": 67,
+      "0.3": 49
+    },
+    "rank_range": 39
+  },
+  {
+    "player_id": "ff861d64-1fd3-530b-a6aa-5ef80262e813",
+    "name": "박민우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 22,
+      "0.2": 21,
+      "0.3": 21
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "0a1329a3-873c-524a-81aa-32cd38d8c02b",
+    "name": "김주원",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 12,
+      "0.2": 12,
+      "0.3": 12
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "dbe3a4ee-1359-5ceb-8e05-592ddb66ee22",
+    "name": "손아섭",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 62,
+      "0.2": 56,
+      "0.3": 48
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "0c786978-b465-5752-a684-5f5c9d3217d1",
+    "name": "김성욱",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 125,
+      "0.2": 124,
+      "0.3": 125
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "3205c0fe-1612-5c73-9f3e-8faf33c5526a",
+    "name": "데이비슨",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 8,
+      "0.2": 8,
+      "0.3": 11
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "4e6d5649-9c87-55c3-972e-98f71949c1a8",
+    "name": "박건우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 27,
+      "0.2": 28,
+      "0.3": 26
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "81673b73-b6ab-5547-981e-a7dc6ce50a3a",
+    "name": "권희동",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 37,
+      "0.2": 32,
+      "0.3": 27
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "003863cb-204c-59cf-b690-86db6779ec07",
+    "name": "천재환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 121,
+      "0.2": 129,
+      "0.3": 137
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "d7628dd7-a2ac-55bb-8189-5ada3ca6f40b",
+    "name": "서호철",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 130,
+      "0.2": 132,
+      "0.3": 130
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "65aadd82-4c30-56a2-b8cc-fddd9e8997af",
+    "name": "김형준",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 71,
+      "0.2": 85,
+      "0.3": 100
+    },
+    "rank_range": 29
+  },
+  {
+    "player_id": "e6465442-4652-5bfa-8824-8e733710b603",
+    "name": "김휘집",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 39,
+      "0.2": 38,
+      "0.3": 42
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "7fca1b98-0bf3-58ad-b72b-bb8fb50b1932",
+    "name": "박찬호",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 60,
+      "0.2": 48,
+      "0.3": 45
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "ed7043ee-3dae-5bee-8d66-a8603b2691bb",
+    "name": "김도영",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 34,
+      "0.2": 35,
+      "0.3": 40
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "2138cf48-ce6d-5126-a3e6-1a6965a7dc3b",
+    "name": "윤도현",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 53,
+      "0.2": 58,
+      "0.3": 61
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "59bc5e89-7544-5e87-9e42-dfd9c74d7c3f",
+    "name": "나성범",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 29,
+      "0.2": 30,
+      "0.3": 31
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "7f46cf4c-d61e-5504-ac1e-4adbbf4747f9",
+    "name": "위즈덤",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 16,
+      "0.2": 17,
+      "0.3": 22
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "bf92c664-e481-5cf4-af7f-562d6ae24c9c",
+    "name": "최형우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 6,
+      "0.2": 6,
+      "0.3": 6
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "301ba598-f733-5396-b99f-c8932747ba2c",
+    "name": "김선빈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 30,
+      "0.2": 31,
+      "0.3": 33
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "29cfcdc8-c779-5019-b42d-786929e3341b",
+    "name": "김규성",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 122,
+      "0.2": 120,
+      "0.3": 119
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "a7d15383-4ff5-528e-8a94-9942d87d1deb",
+    "name": "이우성",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 103,
+      "0.2": 98,
+      "0.3": 94
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "69412bed-1fd8-5603-9cd2-3898873bce8c",
+    "name": "김태군",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 83,
+      "0.2": 83,
+      "0.3": 86
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "8bf4ef0a-e25d-5f07-9ecf-9c6ff3338675",
+    "name": "한준수",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 105,
+      "0.2": 106,
+      "0.3": 105
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "aa6f9265-6133-5a4c-8383-2f5a164d24dd",
+    "name": "최원준",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 153,
+      "0.2": 152,
+      "0.3": 151
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "f6b570dd-ed6c-542a-8d24-298e6c1a6837",
+    "name": "정훈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 140,
+      "0.2": 143,
+      "0.3": 145
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "ad418b11-8a96-5030-9a4d-d4e93ab35528",
+    "name": "전민재",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 67,
+      "0.2": 60,
+      "0.3": 52
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "d2f17610-2769-52f4-94da-5ebec74eb263",
+    "name": "김기연",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 132,
+      "0.2": 137,
+      "0.3": 139
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "63e5b811-b7d4-5e6d-a585-45ba8c54edc1",
+    "name": "최준우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 135,
+      "0.2": 135,
+      "0.3": 136
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d0ebd40f-4307-5675-aa31-b4885c438c0b",
+    "name": "안상현",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 101,
+      "0.2": 112,
+      "0.3": 123
+    },
+    "rank_range": 22
+  },
+  {
+    "player_id": "d1d61163-0343-52ee-9181-1e37bf988399",
+    "name": "양도근",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 114,
+      "0.2": 113,
+      "0.3": 110
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "e5767982-584b-5dc2-96ab-1bca69de12ab",
+    "name": "어준서",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 145,
+      "0.2": 146,
+      "0.3": 147
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "5d74e092-4743-5e6e-8b2f-224c83676471",
+    "name": "권동진",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 146,
+      "0.2": 142,
+      "0.3": 138
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "f399dadb-fb8e-5fbe-bf7c-e8223fe52897",
+    "name": "이도윤",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 127,
+      "0.2": 128,
+      "0.3": 128
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d13dd4f6-126f-573d-a49a-b6c38c81394d",
+    "name": "변우혁",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 134,
+      "0.2": 134,
+      "0.3": 134
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "2f92e86f-8563-527f-8b6f-9fea97d0d3c0",
+    "name": "조형우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 147,
+      "0.2": 148,
+      "0.3": 148
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "04874b51-933b-522d-942d-37eba128bf48",
+    "name": "박계범",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 91,
+      "0.2": 96,
+      "0.3": 93
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "5cde1403-0b9e-59b5-914a-ab30fc7067fb",
+    "name": "이호준",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 63,
+      "0.2": 69,
+      "0.3": 79
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "dfea4ae2-2949-55b9-854b-873958f5f448",
+    "name": "김민성",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 77,
+      "0.2": 75,
+      "0.3": 71
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "84dda268-5964-50d8-bd7c-0273b8d15498",
+    "name": "이진영",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 47,
+      "0.2": 52,
+      "0.3": 58
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "c994f2ee-78b4-5011-8c3b-a96153d459e3",
+    "name": "임병욱",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 110,
+      "0.2": 111,
+      "0.3": 114
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "6e890a8e-cbdb-5224-905d-542d7517091e",
+    "name": "조수행",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 108,
+      "0.2": 103,
+      "0.3": 97
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "a9c79405-03e0-501b-831f-6b05277af3a6",
+    "name": "김동혁",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 85,
+      "0.2": 86,
+      "0.3": 87
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "de65f216-e237-51c2-9668-d1a848d4d8df",
+    "name": "김건희",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 151,
+      "0.2": 151,
+      "0.3": 153
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2c7e1cb5-3ef3-5cc0-86c7-85a7bda5ec1b",
+    "name": "장준원",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 144,
+      "0.2": 145,
+      "0.3": 144
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "60cea393-c69e-5f01-b157-affff6b91415",
+    "name": "최정원",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 66,
+      "0.2": 64,
+      "0.3": 59
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "b0ac820a-a977-5ccb-97bb-04223c64f4eb",
+    "name": "안현민",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 2,
+      "0.2": 2,
+      "0.3": 1
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "fccf44c6-309c-541b-9a43-6c8214747638",
+    "name": "하주석",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 65,
+      "0.2": 68,
+      "0.3": 72
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "0db5ecbf-1882-5cc4-81ed-7c32c677f208",
+    "name": "오영수",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 98,
+      "0.2": 99,
+      "0.3": 101
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "498dc749-27da-5281-b04e-3618af34e3fa",
+    "name": "김동준",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 96,
+      "0.2": 100,
+      "0.3": 103
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "182ae11c-ed09-5b59-ad82-c33fbf7e238a",
+    "name": "박준순",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 100,
+      "0.2": 104,
+      "0.3": 109
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "9ae346cf-a2b3-57ac-b2f8-6a9e6b9fb003",
+    "name": "오선우",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 59,
+      "0.2": 80,
+      "0.3": 107
+    },
+    "rank_range": 48
+  },
+  {
+    "player_id": "d7d04b31-cea2-5718-9be5-d63041da922b",
+    "name": "임지열",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 106,
+      "0.2": 119,
+      "0.3": 132
+    },
+    "rank_range": 26
+  },
+  {
+    "player_id": "4e91a4e7-82eb-54fb-be2f-13e4e4ce4bf7",
+    "name": "한석현",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 102,
+      "0.2": 102,
+      "0.3": 102
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "bdcd41bc-b26c-53a3-a1e8-2c3fe1de43f7",
+    "name": "김호령",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 35,
+      "0.2": 36,
+      "0.3": 43
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "0e21c2cb-c675-5133-a956-846320badf3e",
+    "name": "최정",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 19,
+      "0.2": 22,
+      "0.3": 25
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "559163a7-9cd0-5b10-a81d-a8cb08756731",
+    "name": "이성규",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 64,
+      "0.2": 65,
+      "0.3": 66
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "96bf8c38-02a3-5fd9-90fe-60c36e376619",
+    "name": "김석환",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 72,
+      "0.2": 70,
+      "0.3": 69
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "7e87932a-092a-57fb-9279-1a92b6e4b86e",
+    "name": "장진혁",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 116,
+      "0.2": 116,
+      "0.3": 117
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "26dd6da7-d967-5ee3-ab30-601ae728d270",
+    "name": "박승규",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 42,
+      "0.2": 40,
+      "0.3": 41
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "65fb8cff-3262-5d7f-8f23-748fae8c6cb5",
+    "name": "박민",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 113,
+      "0.2": 115,
+      "0.3": 118
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "b27fd082-523e-5e3c-8d16-2ebdb856085e",
+    "name": "이정훈",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 73,
+      "0.2": 76,
+      "0.3": 83
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "1ad1069c-1d2d-5aab-af01-46e02a8435fc",
+    "name": "고종욱",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 68,
+      "0.2": 66,
+      "0.3": 64
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "773bd42f-d503-5e73-9a74-09f428704d2c",
+    "name": "이창진",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 119,
+      "0.2": 118,
+      "0.3": 113
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "b954fec4-9ac7-5bc2-bcd3-99ba17b4f9bb",
+    "name": "주성원",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 109,
+      "0.2": 109,
+      "0.3": 108
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "20b8f361-bcb8-5a41-81b3-255e161dd89a",
+    "name": "박찬형",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 32,
+      "0.2": 34,
+      "0.3": 35
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "f45d3d56-c6a1-5ecd-8d1e-3cd17357dfe4",
+    "name": "리베라토",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 20,
+      "0.2": 23,
+      "0.3": 23
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "7cd88063-e1c4-5931-ab46-eb8d50d96f0c",
+    "name": "스티븐슨",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 61,
+      "0.2": 63,
+      "0.3": 65
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "f77b9350-bea7-5765-b734-cf405f3453e8",
+    "name": "안재석",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 36,
+      "0.2": 39,
+      "0.3": 46
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "6936a414-247b-5d02-a339-5670e5e91032",
+    "name": "류효승",
+    "season": "2025",
+    "role": "batter",
+    "ranks": {
+      "0.1": 45,
+      "0.2": 46,
+      "0.3": 47
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "bdcd41bc-b26c-53a3-a1e8-2c3fe1de43f7",
+    "name": "김호령",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 137,
+      "0.2": 142,
+      "0.3": 144
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "e6aee276-08c1-5c94-9068-eef60f7363fc",
+    "name": "카스트로",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 12,
+      "0.2": 12,
+      "0.3": 13
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d4fafb23-5a7e-5fbb-93da-f31cb9e79319",
+    "name": "박재현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 39,
+      "0.2": 47,
+      "0.3": 54
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "ed7043ee-3dae-5bee-8d66-a8603b2691bb",
+    "name": "김도영",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 2,
+      "0.2": 2,
+      "0.3": 2
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "59bc5e89-7544-5e87-9e42-dfd9c74d7c3f",
+    "name": "나성범",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 7,
+      "0.2": 9,
+      "0.3": 10
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "301ba598-f733-5396-b99f-c8932747ba2c",
+    "name": "김선빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 74,
+      "0.2": 58,
+      "0.3": 49
+    },
+    "rank_range": 25
+  },
+  {
+    "player_id": "599732fd-1866-599d-bca9-588eeda134fe",
+    "name": "박정우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 63,
+      "0.2": 63,
+      "0.3": 62
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "69412bed-1fd8-5603-9cd2-3898873bce8c",
+    "name": "김태군",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 85,
+      "0.2": 88,
+      "0.3": 91
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "8bf4ef0a-e25d-5f07-9ecf-9c6ff3338675",
+    "name": "한준수",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 27,
+      "0.2": 23,
+      "0.3": 20
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "45613f8a-057c-5220-8c5b-612e981f89fd",
+    "name": "박성한",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 14,
+      "0.2": 11,
+      "0.3": 9
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "111e6a20-addc-5b95-bcde-72968383e82d",
+    "name": "에레디아",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 37,
+      "0.2": 39,
+      "0.3": 46
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "0e21c2cb-c675-5133-a956-846320badf3e",
+    "name": "최정",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 11,
+      "0.2": 13,
+      "0.3": 14
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "d13bcf4a-875c-52a9-84e1-4da7a2bdb89b",
+    "name": "김재환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 82,
+      "0.2": 89,
+      "0.3": 96
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "f773bb05-6119-5c46-a3c5-0922b5e69bc8",
+    "name": "고명준",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 48,
+      "0.2": 52,
+      "0.3": 55
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "25d5b743-894f-523c-90d2-c60c5cde353f",
+    "name": "최지훈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 103,
+      "0.2": 96,
+      "0.3": 92
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "2f92e86f-8563-527f-8b6f-9fea97d0d3c0",
+    "name": "조형우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 86,
+      "0.2": 97,
+      "0.3": 105
+    },
+    "rank_range": 19
+  },
+  {
+    "player_id": "0c786978-b465-5752-a684-5f5c9d3217d1",
+    "name": "김성욱",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 62,
+      "0.2": 66,
+      "0.3": 67
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "d0ebd40f-4307-5675-aa31-b4885c438c0b",
+    "name": "안상현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 138,
+      "0.2": 139,
+      "0.3": 136
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "ffb41d4b-7f5d-5a14-872f-2b5859c8c2e3",
+    "name": "정준재",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 119,
+      "0.2": 101,
+      "0.3": 85
+    },
+    "rank_range": 34
+  },
+  {
+    "player_id": "1d11fd5d-1b94-5f35-9507-44c51acc3961",
+    "name": "오태곤",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 83,
+      "0.2": 83,
+      "0.3": 80
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "aa6f9265-6133-5a4c-8383-2f5a164d24dd",
+    "name": "최원준",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 5,
+      "0.2": 4,
+      "0.3": 4
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "5eb73d33-9d88-5359-8f70-3aa70b49c86a",
+    "name": "김현수",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 43,
+      "0.2": 40,
+      "0.3": 41
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "e0d91903-1fd6-50de-8db5-86fd166fe954",
+    "name": "배정대",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 107,
+      "0.2": 108,
+      "0.3": 109
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "b0ac820a-a977-5ccb-97bb-04223c64f4eb",
+    "name": "안현민",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 8,
+      "0.2": 7,
+      "0.3": 6
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "24321b1a-7128-520b-85f2-b87dec45794e",
+    "name": "오윤석",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 89,
+      "0.2": 94,
+      "0.3": 99
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "9ae29067-a074-5ab0-929f-12bbad09fb5f",
+    "name": "힐리어드",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 4,
+      "0.2": 6,
+      "0.3": 7
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "44f6f4f1-c178-5d75-8934-233ee5189d5a",
+    "name": "류현인",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 41,
+      "0.2": 38,
+      "0.3": 37
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "bb8200e0-afb7-5a81-9173-2be5d8fd7e94",
+    "name": "장성우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 55,
+      "0.2": 55,
+      "0.3": 58
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "d6b030f7-b61f-5160-b8f0-35b48d046974",
+    "name": "허경민",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 28,
+      "0.2": 24,
+      "0.3": 21
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "cee85ed8-a6b1-5839-bf32-df0af1fe0104",
+    "name": "한승택",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 147,
+      "0.2": 148,
+      "0.3": 148
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "f7783fa2-2911-52ec-b892-1d5734c47234",
+    "name": "이강민",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 146,
+      "0.2": 147,
+      "0.3": 147
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "6ff7923d-3f0a-5186-9d6f-d15a1a00ba2c",
+    "name": "홍창기",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 141,
+      "0.2": 110,
+      "0.3": 81
+    },
+    "rank_range": 60
+  },
+  {
+    "player_id": "c7c9aad0-5e68-56cc-81e7-0114c9a7dced",
+    "name": "신민재",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 148,
+      "0.2": 146,
+      "0.3": 145
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "86c22b52-bea8-5cee-b93b-9593307d1a0f",
+    "name": "오스틴",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 1,
+      "0.2": 1,
+      "0.3": 1
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "cb3846f4-467f-5918-8739-f85a5573142c",
+    "name": "문보경",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 64,
+      "0.2": 64,
+      "0.3": 61
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "e81ca800-2652-5dee-8739-d2a11be1682b",
+    "name": "박동원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 87,
+      "0.2": 95,
+      "0.3": 101
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "8eaa9d6a-61bb-506f-b147-9f757ea3e0f9",
+    "name": "천성호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 75,
+      "0.2": 71,
+      "0.3": 69
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "0ebe556e-6730-5b66-a212-e52730f47657",
+    "name": "문성주",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 91,
+      "0.2": 90,
+      "0.3": 86
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "33cf1b61-2b84-5a84-a73a-3c9790fd52bf",
+    "name": "오지환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 90,
+      "0.2": 85,
+      "0.3": 78
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "cc459f35-21ff-5c77-96e9-c8219f8815f6",
+    "name": "이재원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 54,
+      "0.2": 61,
+      "0.3": 68
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "c20aed1c-437d-5461-b315-0986e710c642",
+    "name": "이주헌",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 133,
+      "0.2": 140,
+      "0.3": 140
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "5d65b39a-c7fb-580f-9df2-a96f062485f4",
+    "name": "구본혁",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 129,
+      "0.2": 114,
+      "0.3": 104
+    },
+    "rank_range": 25
+  },
+  {
+    "player_id": "511c228d-7a5c-5205-b13d-0a2bd52583af",
+    "name": "박해민",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 65,
+      "0.2": 54,
+      "0.3": 42
+    },
+    "rank_range": 23
+  },
+  {
+    "player_id": "81fedb1e-3749-5726-a4c7-9f7ab8b7a205",
+    "name": "레이예스",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 6,
+      "0.2": 5,
+      "0.3": 5
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "03eb4328-42cb-5f3f-972c-2fdf40b05ed5",
+    "name": "손호영",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 121,
+      "0.2": 130,
+      "0.3": 135
+    },
+    "rank_range": 14
+  },
+  {
+    "player_id": "22cc18d7-465a-57e9-8437-cc79cb81cfc3",
+    "name": "윤동희",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 134,
+      "0.2": 133,
+      "0.3": 131
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "a1fa6b89-7425-5062-b841-b05f34822c9e",
+    "name": "전준우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 144,
+      "0.2": 143,
+      "0.3": 142
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "788ee2b5-1ee8-547c-b7dd-cdc6560513e4",
+    "name": "유강남",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 113,
+      "0.2": 116,
+      "0.3": 120
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "53a9861c-4451-56d9-b506-ab3ff7709219",
+    "name": "손성빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 77,
+      "0.2": 76,
+      "0.3": 77
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "73b29d2b-53b9-52fe-b863-4b36843bbeeb",
+    "name": "노진혁",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 120,
+      "0.2": 119,
+      "0.3": 117
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "ef3a9bad-45ab-50a7-a4de-94539f6a41ab",
+    "name": "박승욱",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 124,
+      "0.2": 128,
+      "0.3": 132
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "86539edf-895e-5666-8371-ede1bb1c5850",
+    "name": "한태양",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 106,
+      "0.2": 104,
+      "0.3": 100
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "ad418b11-8a96-5030-9a4d-d4e93ab35528",
+    "name": "전민재",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 115,
+      "0.2": 121,
+      "0.3": 124
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "e08a723b-0e65-550b-9d63-0edeada5871d",
+    "name": "장두성",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 114,
+      "0.2": 115,
+      "0.3": 118
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "ca342e6d-610f-529b-947f-17fd9a25faea",
+    "name": "황성빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 109,
+      "0.2": 102,
+      "0.3": 98
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "52253cb8-7697-5347-a32a-e523048deb53",
+    "name": "이재현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 50,
+      "0.2": 53,
+      "0.3": 53
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "83bb767e-b7c0-585b-8723-81d3209b691a",
+    "name": "김성윤",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 46,
+      "0.2": 41,
+      "0.3": 38
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "74d26b87-a6a1-5da8-9011-0a29d442ce63",
+    "name": "구자욱",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 3,
+      "0.2": 3,
+      "0.3": 3
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "20c6f5c8-9062-5f14-a775-91f858f3b479",
+    "name": "디아즈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 10,
+      "0.2": 10,
+      "0.3": 11
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "bf92c664-e481-5cf4-af7f-562d6ae24c9c",
+    "name": "최형우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 17,
+      "0.2": 17,
+      "0.3": 15
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "19bb50c2-9096-5c89-8601-2ae0aecd1994",
+    "name": "전병우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 57,
+      "0.2": 56,
+      "0.3": 56
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "fdad02a0-df49-5ae2-a2b5-18df8b4cf780",
+    "name": "김영웅",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 145,
+      "0.2": 145,
+      "0.3": 146
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7dcfc85e-1ee8-5881-b7f6-98d05a95c12d",
+    "name": "강민호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 45,
+      "0.2": 45,
+      "0.3": 43
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "6cc0ba8c-06f4-5b65-aaed-d2a27fb6c47a",
+    "name": "류지혁",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 69,
+      "0.2": 68,
+      "0.3": 70
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "db3fa21e-88fe-59fa-bca3-7154d5034777",
+    "name": "김지찬",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 52,
+      "0.2": 43,
+      "0.3": 36
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "7fca1b98-0bf3-58ad-b72b-bb8fb50b1932",
+    "name": "박찬호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 104,
+      "0.2": 98,
+      "0.3": 95
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "3d80617f-00c1-5bbb-8891-76104e1f5e8e",
+    "name": "정수빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 140,
+      "0.2": 137,
+      "0.3": 125
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "2e9209d8-2549-5290-bdca-1e4036ffd486",
+    "name": "카메론",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 35,
+      "0.2": 36,
+      "0.3": 39
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "c39a70ea-2bc8-5e38-9e4f-20827e4729ed",
+    "name": "김민석",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 32,
+      "0.2": 32,
+      "0.3": 31
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "5f12e4a9-a285-50ca-967c-360ff138ddc0",
+    "name": "양의지",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 31,
+      "0.2": 33,
+      "0.3": 32
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "daee5103-e196-5464-8d93-50db801752e7",
+    "name": "윤준호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 142,
+      "0.2": 141,
+      "0.3": 141
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "9209b258-5bb4-5d8b-b952-1cacd834458d",
+    "name": "강승호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 59,
+      "0.2": 62,
+      "0.3": 65
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "f00d4bbe-a93f-5cfa-beb3-e58515f88d65",
+    "name": "양석환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 105,
+      "0.2": 107,
+      "0.3": 111
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "182ae11c-ed09-5b59-ad82-c33fbf7e238a",
+    "name": "박준순",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 22,
+      "0.2": 22,
+      "0.3": 29
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "f77b9350-bea7-5765-b734-cf405f3453e8",
+    "name": "안재석",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 58,
+      "0.2": 57,
+      "0.3": 60
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "bc18125d-afd7-509e-9fc4-193f34079ad7",
+    "name": "박지훈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 88,
+      "0.2": 84,
+      "0.3": 75
+    },
+    "rank_range": 13
+  },
+  {
+    "player_id": "0a1329a3-873c-524a-81aa-32cd38d8c02b",
+    "name": "김주원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 29,
+      "0.2": 28,
+      "0.3": 25
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "81673b73-b6ab-5547-981e-a7dc6ce50a3a",
+    "name": "권희동",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 94,
+      "0.2": 80,
+      "0.3": 63
+    },
+    "rank_range": 31
+  },
+  {
+    "player_id": "ff861d64-1fd3-530b-a6aa-5ef80262e813",
+    "name": "박민우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 18,
+      "0.2": 16,
+      "0.3": 12
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "e0638bf4-8e7b-51ae-ae40-e07641975e27",
+    "name": "김한별",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 116,
+      "0.2": 120,
+      "0.3": 122
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "3205c0fe-1612-5c73-9f3e-8faf33c5526a",
+    "name": "데이비슨",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 13,
+      "0.2": 15,
+      "0.3": 17
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "4e6d5649-9c87-55c3-972e-98f71949c1a8",
+    "name": "박건우",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 20,
+      "0.2": 19,
+      "0.3": 18
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "003863cb-204c-59cf-b690-86db6779ec07",
+    "name": "천재환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 42,
+      "0.2": 44,
+      "0.3": 44
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "e6465442-4652-5bfa-8824-8e733710b603",
+    "name": "김휘집",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 25,
+      "0.2": 26,
+      "0.3": 27
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "65aadd82-4c30-56a2-b8cc-fddd9e8997af",
+    "name": "김형준",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 61,
+      "0.2": 74,
+      "0.3": 94
+    },
+    "rank_range": 33
+  },
+  {
+    "player_id": "d7628dd7-a2ac-55bb-8189-5ada3ca6f40b",
+    "name": "서호철",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 122,
+      "0.2": 117,
+      "0.3": 113
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "60cea393-c69e-5f01-b157-affff6b91415",
+    "name": "최정원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 130,
+      "0.2": 122,
+      "0.3": 112
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "62c1aecc-b5e0-5e06-94b2-0cd9fc69fe80",
+    "name": "안치홍",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 98,
+      "0.2": 92,
+      "0.3": 82
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "b47dead9-de57-533c-b43c-70f87801b588",
+    "name": "최주환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 131,
+      "0.2": 126,
+      "0.3": 114
+    },
+    "rank_range": 17
+  },
+  {
+    "player_id": "de65f216-e237-51c2-9668-d1a848d4d8df",
+    "name": "김건희",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 108,
+      "0.2": 127,
+      "0.3": 139
+    },
+    "rank_range": 31
+  },
+  {
+    "player_id": "07379ca3-d47c-51e2-9622-50c7ecd22cdf",
+    "name": "박찬혁",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 99,
+      "0.2": 106,
+      "0.3": 115
+    },
+    "rank_range": 16
+  },
+  {
+    "player_id": "52f80cb1-3440-5682-ba16-95fa70683faa",
+    "name": "이형종",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 111,
+      "0.2": 111,
+      "0.3": 116
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "955291a3-e44d-507f-bc38-60409a005bdf",
+    "name": "추재현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 68,
+      "0.2": 65,
+      "0.3": 57
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "2215cc70-6bfd-5640-939d-c5670d1898d9",
+    "name": "오재원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 96,
+      "0.2": 99,
+      "0.3": 102
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "398713b5-bf2f-5e7a-bf69-a8189ab67b01",
+    "name": "페라자",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 9,
+      "0.2": 8,
+      "0.3": 8
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "73a0c48d-431e-5485-85c7-3232086df02a",
+    "name": "문현빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 21,
+      "0.2": 21,
+      "0.3": 22
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7e96fa57-4e27-5ab0-b9c2-28171fe4a6b7",
+    "name": "노시환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 19,
+      "0.2": 20,
+      "0.3": 26
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "f8a50425-968c-5bcf-919b-2d4908229555",
+    "name": "강백호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 15,
+      "0.2": 14,
+      "0.3": 16
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "53bcd91a-8a74-5a03-a314-9e1569abb731",
+    "name": "채은성",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 51,
+      "0.2": 50,
+      "0.3": 48
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "fccf44c6-309c-541b-9a43-6c8214747638",
+    "name": "하주석",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 125,
+      "0.2": 136,
+      "0.3": 137
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "e2f58bf8-3f59-55af-bdd7-11b38f2b44ed",
+    "name": "허인서",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 33,
+      "0.2": 42,
+      "0.3": 52
+    },
+    "rank_range": 19
+  },
+  {
+    "player_id": "07f015fe-151c-5d57-9c6c-b0bb703f04e5",
+    "name": "최재훈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 139,
+      "0.2": 138,
+      "0.3": 129
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "dbe3a4ee-1359-5ceb-8e05-592ddb66ee22",
+    "name": "손아섭",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 132,
+      "0.2": 134,
+      "0.3": 133
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "a7559584-a40f-5a3a-9c8a-f47fd6bf9c54",
+    "name": "황영묵",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 123,
+      "0.2": 124,
+      "0.3": 121
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "27f68698-2cc5-5801-b0f2-812607bc76c7",
+    "name": "심우준",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 126,
+      "0.2": 113,
+      "0.3": 107
+    },
+    "rank_range": 19
+  },
+  {
+    "player_id": "60875bf6-b69d-5397-b4cb-b69ed2d41b33",
+    "name": "김상수",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 95,
+      "0.2": 75,
+      "0.3": 59
+    },
+    "rank_range": 36
+  },
+  {
+    "player_id": "5d74e092-4743-5e6e-8b2f-224c83676471",
+    "name": "권동진",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 71,
+      "0.2": 72,
+      "0.3": 79
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "fa0ba643-562f-5791-b53a-a439784c0102",
+    "name": "오명진",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 76,
+      "0.2": 82,
+      "0.3": 89
+    },
+    "rank_range": 13
+  },
+  {
+    "player_id": "dbf0d19a-3c2c-51dc-a987-a412f070244d",
+    "name": "이유찬",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 135,
+      "0.2": 131,
+      "0.3": 128
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "6e890a8e-cbdb-5224-905d-542d7517091e",
+    "name": "조수행",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 53,
+      "0.2": 51,
+      "0.3": 51
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "4e91a4e7-82eb-54fb-be2f-13e4e4ce4bf7",
+    "name": "한석현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 93,
+      "0.2": 93,
+      "0.3": 93
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "2436413d-60e4-5b91-b250-7d2c75ad2ec4",
+    "name": "최인호",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 40,
+      "0.2": 37,
+      "0.3": 35
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "d3fb77dd-36d2-5f76-bbb4-35e6e29250c5",
+    "name": "김태연",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 49,
+      "0.2": 48,
+      "0.3": 45
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "84dda268-5964-50d8-bd7c-0273b8d15498",
+    "name": "이진영",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 81,
+      "0.2": 81,
+      "0.3": 84
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "f399dadb-fb8e-5fbe-bf7c-e8223fe52897",
+    "name": "이도윤",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 143,
+      "0.2": 144,
+      "0.3": 143
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "8a2bf044-195a-5c9f-a467-f64f58a0740e",
+    "name": "송찬의",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 23,
+      "0.2": 25,
+      "0.3": 30
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "29fbcaf8-e26a-5c6c-b062-64eb5e7c8290",
+    "name": "신재인",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 112,
+      "0.2": 109,
+      "0.3": 110
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "a7d15383-4ff5-528e-8a94-9942d87d1deb",
+    "name": "이우성",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 80,
+      "0.2": 79,
+      "0.3": 73
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "ef719eaa-f7e3-5296-9bea-89dae08501f9",
+    "name": "김헌곤",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 67,
+      "0.2": 69,
+      "0.3": 72
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "e64cf39d-99e4-5f15-aa39-49fd0a527d16",
+    "name": "한유섬",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 127,
+      "0.2": 129,
+      "0.3": 127
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "441be7a8-d24f-5175-8007-94b1f497f3cc",
+    "name": "이지영",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 92,
+      "0.2": 91,
+      "0.3": 88
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "654d4e1f-6c68-5f98-afa7-f81027479051",
+    "name": "양우현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 128,
+      "0.2": 132,
+      "0.3": 134
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "6b7cf547-4de3-547a-a6b3-9c9799d947dc",
+    "name": "한동희",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 16,
+      "0.2": 18,
+      "0.3": 19
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "4fbdf95f-bd28-5304-9097-f8f3a3ed3a26",
+    "name": "박상준",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 60,
+      "0.2": 60,
+      "0.3": 64
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "3552f253-aa2d-5d52-85d3-60723514457e",
+    "name": "이원석",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 101,
+      "0.2": 103,
+      "0.3": 106
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "26dd6da7-d967-5ee3-ab30-601ae728d270",
+    "name": "박승규",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 26,
+      "0.2": 27,
+      "0.3": 28
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "39f15b2d-ee56-5f15-8d92-31708c3ae045",
+    "name": "박정현",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 56,
+      "0.2": 59,
+      "0.3": 66
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "2c7e1cb5-3ef3-5cc0-86c7-85a7bda5ec1b",
+    "name": "장준원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 78,
+      "0.2": 77,
+      "0.3": 76
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "371704fc-c116-5271-93e7-229ede9fe4a3",
+    "name": "안중열",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 73,
+      "0.2": 73,
+      "0.3": 83
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "a83dd15d-8586-5227-a5b5-0d6e08977e2e",
+    "name": "김동헌",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 102,
+      "0.2": 105,
+      "0.3": 108
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "b51fbdfe-3373-5cfb-8646-51e956fad625",
+    "name": "김민혁",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 136,
+      "0.2": 135,
+      "0.3": 130
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "47b97b1a-0bbf-5089-9b95-6bd2570671d1",
+    "name": "류승민",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 100,
+      "0.2": 100,
+      "0.3": 103
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "53f0aadc-e49e-53c6-8d2a-5b0fa40aad6f",
+    "name": "김도환",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 84,
+      "0.2": 87,
+      "0.3": 90
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "c994f2ee-78b4-5011-8c3b-a96153d459e3",
+    "name": "임병욱",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 97,
+      "0.2": 118,
+      "0.3": 138
+    },
+    "rank_range": 41
+  },
+  {
+    "player_id": "e365f1d9-5345-5f6b-8a94-b6552b68ca39",
+    "name": "박시원",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 110,
+      "0.2": 112,
+      "0.3": 119
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "1cc4cf64-3914-5980-8d77-d0d9a19a4958",
+    "name": "권혁빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 149,
+      "0.2": 149,
+      "0.3": 149
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "13da218f-599f-5a36-addc-42154fd947ce",
+    "name": "아데를린",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 47,
+      "0.2": 49,
+      "0.3": 50
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "b1ea7ca2-0c4f-5bf8-8e79-c98e14baecb2",
+    "name": "고승민",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 30,
+      "0.2": 34,
+      "0.3": 40
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "fbf27ae0-2266-5c1e-aea5-8734cfe2cf0c",
+    "name": "나승엽",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 36,
+      "0.2": 31,
+      "0.3": 24
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "8b2b6ef5-dad8-5b75-819b-2b46c4b6bbd1",
+    "name": "서건창",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 34,
+      "0.2": 29,
+      "0.3": 23
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "21eecdfe-9a7f-52d9-902d-2b1c8846902b",
+    "name": "김웅빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 79,
+      "0.2": 86,
+      "0.3": 97
+    },
+    "rank_range": 18
+  },
+  {
+    "player_id": "93f9d9ce-318d-5bc6-836f-ea67f194ebb2",
+    "name": "문정빈",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 24,
+      "0.2": 30,
+      "0.3": 33
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "eb5ebb79-c1b1-5667-a918-7d6c731ea8d0",
+    "name": "여동욱",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 118,
+      "0.2": 123,
+      "0.3": 123
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "f9f012a1-78cd-5c5a-94ac-40b3ffb97dd9",
+    "name": "히우라",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 44,
+      "0.2": 46,
+      "0.3": 47
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "8579c8d1-eb0f-5bf2-bb59-2bfa56910ecf",
+    "name": "전의산",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 66,
+      "0.2": 67,
+      "0.3": 71
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "e5dae636-72c9-5fca-a6c4-be2831959c54",
+    "name": "김대한",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 117,
+      "0.2": 125,
+      "0.3": 126
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "9bb1f942-a60a-5b28-b22f-05321880c137",
+    "name": "블레인",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 72,
+      "0.2": 78,
+      "0.3": 87
+    },
+    "rank_range": 15
+  },
+  {
+    "player_id": "d8de9e6c-2d9e-5989-bfdb-f0c827653cae",
+    "name": "한지윤",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 70,
+      "0.2": 70,
+      "0.3": 74
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "d436e2b3-a551-550e-907c-4e1c1ea1061a",
+    "name": "세베리노",
+    "season": "2026",
+    "role": "batter",
+    "ranks": {
+      "0.1": 38,
+      "0.2": 35,
+      "0.3": 34
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "8ba9f462-e056-5834-8597-75be1030f661",
+    "name": "류현진",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 9,
+      "0.2": 9,
+      "0.3": 10
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "e00d86d7-b5b9-5158-9c26-ca52e04ef2cd",
+    "name": "엔스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 20,
+      "0.2": 21,
+      "0.3": 22
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "6c787ce6-8438-5c46-ab91-00d4ca6a804f",
+    "name": "윌커슨",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 6,
+      "0.2": 5,
+      "0.3": 5
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "1d902319-dec9-5027-b359-62f0e72b6aeb",
+    "name": "김광현",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 47,
+      "0.2": 51,
+      "0.3": 55
+    },
+    "rank_range": 8
+  },
+  {
+    "player_id": "9a4cca71-a375-5797-979c-33b78c325b3e",
+    "name": "오원석",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 49,
+      "0.2": 53,
+      "0.3": 56
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "fb58f7ec-7b9a-58b1-8f6c-db8a51f943b7",
+    "name": "알칸타라",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 35,
+      "0.2": 34,
+      "0.3": 30
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "6c0e3670-0bc5-53c1-83ba-ffbd8f3c2a59",
+    "name": "하트",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 1,
+      "0.2": 1,
+      "0.3": 1
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "94a18b01-6b0b-542e-9846-fcdbbc7ce5df",
+    "name": "코너",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 5,
+      "0.2": 6,
+      "0.3": 6
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "4557708a-ec0b-5468-bdfd-c23b04db1c0f",
+    "name": "쿠에바스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 12,
+      "0.2": 11,
+      "0.3": 7
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "f1081f82-eff1-58a9-a048-671e3ad83e8e",
+    "name": "후라도",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 3,
+      "0.2": 2,
+      "0.3": 2
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "cb9b381e-25ce-5ef4-ac0c-b2410fc65931",
+    "name": "크로우",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 23,
+      "0.2": 23,
+      "0.3": 26
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "4a02e247-0255-5c80-a724-648add2b66ba",
+    "name": "페냐",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 46,
+      "0.2": 44,
+      "0.3": 44
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "23bb3081-fb3c-5f52-ba0f-bd7094d3b532",
+    "name": "임찬규",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 13,
+      "0.2": 14,
+      "0.3": 16
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "8116bb5c-726d-57d1-8ab8-1e9a555f0dcb",
+    "name": "박세웅",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 36,
+      "0.2": 33,
+      "0.3": 25
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "5f21e8f5-831b-550f-a873-b3e0fbbe103a",
+    "name": "엘리아스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 17,
+      "0.2": 16,
+      "0.3": 13
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "b97b69fc-35c5-5ec4-892a-cfefb5459b2b",
+    "name": "브랜든",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 14,
+      "0.2": 17,
+      "0.3": 17
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "2f3eb70d-2cfa-525b-a2d0-a82ee33e6091",
+    "name": "신민혁",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 24,
+      "0.2": 24,
+      "0.3": 28
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "05b2cb01-87a4-56ca-8bfc-4ef348092e68",
+    "name": "레예스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 10,
+      "0.2": 10,
+      "0.3": 11
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d31752a3-718e-564b-8481-36b4df8ebd13",
+    "name": "엄상백",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 40,
+      "0.2": 39,
+      "0.3": 39
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "76d24259-1dd5-5c7a-a985-d5aea61dcb8e",
+    "name": "반즈",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 4,
+      "0.2": 4,
+      "0.3": 4
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "dd57c4ac-2355-5937-b936-fcb98dcb9210",
+    "name": "양현종",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 15,
+      "0.2": 13,
+      "0.3": 12
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "2eba4b0c-3857-5cf4-883a-2b824d420971",
+    "name": "곽빈",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 19,
+      "0.2": 18,
+      "0.3": 19
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "34ab2425-c30f-5faa-afad-465986d0420b",
+    "name": "벤자민",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 32,
+      "0.2": 27,
+      "0.3": 23
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "982dbb92-b20e-5944-b16f-7acc6d6f9442",
+    "name": "백정현",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 57,
+      "0.2": 57,
+      "0.3": 57
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "be69ed03-ff7c-544c-b807-51a5f1caaedd",
+    "name": "켈리",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 30,
+      "0.2": 25,
+      "0.3": 24
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "0c549cd4-8c18-5691-9e8a-81c8df795fd5",
+    "name": "헤이수스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 7,
+      "0.2": 7,
+      "0.3": 8
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "df51888e-3b65-52e6-b320-1ce9110b97b8",
+    "name": "김윤하",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 56,
+      "0.2": 54,
+      "0.3": 46
+    },
+    "rank_range": 10
+  },
+  {
+    "player_id": "2427396f-15ab-5d95-8108-acbaa0b2e7ba",
+    "name": "카스타노",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 22,
+      "0.2": 20,
+      "0.3": 18
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "a1f61c2f-ce35-5c55-809c-b78fc965cec9",
+    "name": "산체스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 29,
+      "0.2": 30,
+      "0.3": 29
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "00e78fc0-c34e-5602-89e7-3831eaaad957",
+    "name": "박종훈",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 54,
+      "0.2": 55,
+      "0.3": 54
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "545f1fce-8f92-522c-b6e5-cd997b49a75e",
+    "name": "송영진",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 59,
+      "0.2": 61,
+      "0.3": 61
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "db430597-7869-5851-8c4f-d88bb0ecd297",
+    "name": "나균안",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 64,
+      "0.2": 64,
+      "0.3": 64
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "928a5aa6-6ee8-58ee-833b-7077a1db27a5",
+    "name": "네일",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 2,
+      "0.2": 3,
+      "0.3": 3
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "4f6aa5b0-0bd5-562b-91c9-90f3442e6f4b",
+    "name": "최원준",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 63,
+      "0.2": 63,
+      "0.3": 63
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "712d654f-7ef8-5a51-8ec7-27e874854a49",
+    "name": "고영표",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 38,
+      "0.2": 38,
+      "0.3": 37
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7d7f4e6a-398e-5fe2-b8e1-6a62a4a5d263",
+    "name": "원태인",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 8,
+      "0.2": 8,
+      "0.3": 9
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2ff02bb3-deeb-5d47-ab01-5d3c3bd981f6",
+    "name": "최원태",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 21,
+      "0.2": 22,
+      "0.3": 21
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2a9c57b1-7fc2-5b4e-8d22-6296b1ab3f89",
+    "name": "이재학",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 55,
+      "0.2": 56,
+      "0.3": 53
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "dc410417-7f0a-52be-b888-16e38ddc8fd1",
+    "name": "문동주",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 48,
+      "0.2": 47,
+      "0.3": 45
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "f5957cd6-e51b-5063-862a-031cb5eebc5b",
+    "name": "김동주",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 58,
+      "0.2": 58,
+      "0.3": 58
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "a5e14f3d-d7c2-54f6-9555-a08c6dae963a",
+    "name": "손주영",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 11,
+      "0.2": 12,
+      "0.3": 15
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "caf8e2e6-0698-5a07-ae68-2a473c5d15bd",
+    "name": "황동하",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 33,
+      "0.2": 36,
+      "0.3": 38
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "fd356625-f30c-57ab-bf6b-6a1fc4104c3f",
+    "name": "하영민",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 25,
+      "0.2": 28,
+      "0.3": 32
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "d0d69182-9f42-5c61-aeb6-9e2e71d025d9",
+    "name": "이인복",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 62,
+      "0.2": 62,
+      "0.3": 62
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "d298e763-a4a0-5c63-8dd2-e52cd7ed06ad",
+    "name": "윤영철",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 26,
+      "0.2": 29,
+      "0.3": 33
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "360ad169-d457-596a-bc70-c8eccff77bcb",
+    "name": "조이현",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 51,
+      "0.2": 48,
+      "0.3": 49
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "413b66fd-2861-51c2-b874-2975629b66d0",
+    "name": "김인범",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 43,
+      "0.2": 45,
+      "0.3": 47
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "dddc6599-9bbb-5705-8cbf-409b2401df6a",
+    "name": "이호성",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 60,
+      "0.2": 59,
+      "0.3": 60
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "52f76abc-f2a9-549a-98bf-0380957a0f98",
+    "name": "육청명",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 39,
+      "0.2": 40,
+      "0.3": 40
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7be57f97-bc2c-5803-8b28-ed9c4412cb0c",
+    "name": "최준호",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 41,
+      "0.2": 42,
+      "0.3": 43
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "cb525ccc-0c62-5571-837c-cfbe4b73a650",
+    "name": "이승현",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 28,
+      "0.2": 32,
+      "0.3": 34
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "2be2a2f7-d874-5a5d-9c33-485aa67631fd",
+    "name": "이종민",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 61,
+      "0.2": 60,
+      "0.3": 59
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "071017c9-91e2-55fe-904d-5b3b61f45192",
+    "name": "앤더슨",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 18,
+      "0.2": 19,
+      "0.3": 20
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "63a46e71-f7ac-56f5-8c67-2a7a73c2f796",
+    "name": "이용준",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 52,
+      "0.2": 50,
+      "0.3": 50
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2b951fe3-3d93-5c7d-9b62-6aa28681d394",
+    "name": "김진욱",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 50,
+      "0.2": 49,
+      "0.3": 52
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "f77bdc92-8c20-5d8e-a023-bcff1dd2bfbf",
+    "name": "시라카와",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 45,
+      "0.2": 43,
+      "0.3": 42
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "792b7f0d-119b-5c45-ad6c-30158bae2397",
+    "name": "바리아",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 44,
+      "0.2": 46,
+      "0.3": 48
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "1c2228f9-0636-52a7-b9c7-e46b1cf36848",
+    "name": "임상현",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 53,
+      "0.2": 52,
+      "0.3": 51
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2596ca25-1826-57e7-96af-ed526e952c1c",
+    "name": "알드레드",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 34,
+      "0.2": 35,
+      "0.3": 35
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "632e0fe8-1eab-5b30-9df3-5db018e1a5ad",
+    "name": "와이스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 16,
+      "0.2": 15,
+      "0.3": 14
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "96acac35-4017-5dc9-879a-6dc98714b73a",
+    "name": "발라조빅",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 31,
+      "0.2": 31,
+      "0.3": 31
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "efa07cb2-1248-5208-8c41-c1caed07b01d",
+    "name": "에르난데스",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 27,
+      "0.2": 26,
+      "0.3": 27
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "242f6c73-0593-52c6-9d1f-26182f7af209",
+    "name": "요키시",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 42,
+      "0.2": 41,
+      "0.3": 41
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "c3ea9d22-5d83-59ad-9092-c2679c773859",
+    "name": "라우어",
+    "season": "2024",
+    "role": "starter",
+    "ranks": {
+      "0.1": 37,
+      "0.2": 37,
+      "0.3": 36
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "06a34576-843c-567f-8665-d1dd7ccd43af",
+    "name": "로젠버그",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 18,
+      "0.2": 18,
+      "0.3": 17
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "f1081f82-eff1-58a9-a048-671e3ad83e8e",
+    "name": "후라도",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 2,
+      "0.2": 2,
+      "0.3": 2
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "76d24259-1dd5-5c7a-a985-d5aea61dcb8e",
+    "name": "반즈",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 34,
+      "0.2": 33,
+      "0.3": 32
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "8f2ee66f-3a11-580a-a74b-cec6c783d338",
+    "name": "치리노스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 10,
+      "0.2": 10,
+      "0.3": 8
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "98b38d78-2fb8-54f3-9810-a62381d97be9",
+    "name": "콜어빈",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 37,
+      "0.2": 38,
+      "0.3": 40
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "071017c9-91e2-55fe-904d-5b3b61f45192",
+    "name": "앤더슨",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 4,
+      "0.2": 4,
+      "0.3": 6
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "f20c63e7-ed70-53bd-b352-2f12da253daa",
+    "name": "폰세",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 1,
+      "0.2": 1,
+      "0.3": 1
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "0c549cd4-8c18-5691-9e8a-81c8df795fd5",
+    "name": "헤이수스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 26,
+      "0.2": 25,
+      "0.3": 26
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "a96f98c3-0c22-5f4b-9020-583dc43d5a40",
+    "name": "로건",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 36,
+      "0.2": 35,
+      "0.3": 34
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "928a5aa6-6ee8-58ee-833b-7077a1db27a5",
+    "name": "네일",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 3,
+      "0.2": 3,
+      "0.3": 3
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "8116bb5c-726d-57d1-8ab8-1e9a555f0dcb",
+    "name": "박세웅",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 45,
+      "0.2": 41,
+      "0.3": 38
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "a5e14f3d-d7c2-54f6-9555-a08c6dae963a",
+    "name": "손주영",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 14,
+      "0.2": 13,
+      "0.3": 13
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "71ed890c-bd9d-5d28-b88e-83e30744dad3",
+    "name": "잭로그",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 5,
+      "0.2": 5,
+      "0.3": 4
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "1d902319-dec9-5027-b359-62f0e72b6aeb",
+    "name": "김광현",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 51,
+      "0.2": 52,
+      "0.3": 53
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "6f39d392-47ce-5807-b289-a5a7d449e2b5",
+    "name": "라일리",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 16,
+      "0.2": 15,
+      "0.3": 15
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "dd57c4ac-2355-5937-b936-fcb98dcb9210",
+    "name": "양현종",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 54,
+      "0.2": 54,
+      "0.3": 55
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "632e0fe8-1eab-5b30-9df3-5db018e1a5ad",
+    "name": "와이스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 6,
+      "0.2": 6,
+      "0.3": 5
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "4557708a-ec0b-5468-bdfd-c23b04db1c0f",
+    "name": "쿠에바스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 46,
+      "0.2": 44,
+      "0.3": 42
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "fd356625-f30c-57ab-bf6b-6a1fc4104c3f",
+    "name": "하영민",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 47,
+      "0.2": 40,
+      "0.3": 36
+    },
+    "rank_range": 11
+  },
+  {
+    "player_id": "df51888e-3b65-52e6-b320-1ce9110b97b8",
+    "name": "김윤하",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 56,
+      "0.2": 56,
+      "0.3": 56
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "00586d2d-bdce-5c13-9190-1ed33c188ac2",
+    "name": "올러",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 20,
+      "0.2": 19,
+      "0.3": 18
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "8f24e687-85a8-5a30-86e7-8b21b689dbec",
+    "name": "데이비슨",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 24,
+      "0.2": 23,
+      "0.3": 22
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "b78a0399-750e-5538-b53e-3c1718f256fc",
+    "name": "문승원",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 48,
+      "0.2": 48,
+      "0.3": 49
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "712d654f-7ef8-5a51-8ec7-27e874854a49",
+    "name": "고영표",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 11,
+      "0.2": 11,
+      "0.3": 9
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2ff02bb3-deeb-5d47-ab01-5d3c3bd981f6",
+    "name": "최원태",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 43,
+      "0.2": 45,
+      "0.3": 45
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "8ba9f462-e056-5834-8597-75be1030f661",
+    "name": "류현진",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 17,
+      "0.2": 17,
+      "0.3": 19
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "efa07cb2-1248-5208-8c41-c1caed07b01d",
+    "name": "에르난데스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 31,
+      "0.2": 32,
+      "0.3": 31
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d31752a3-718e-564b-8481-36b4df8ebd13",
+    "name": "엄상백",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 57,
+      "0.2": 57,
+      "0.3": 57
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "23bb3081-fb3c-5f52-ba0f-bd7094d3b532",
+    "name": "임찬규",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 7,
+      "0.2": 9,
+      "0.3": 12
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "e59da3a9-02db-5015-94ad-eefb664509bf",
+    "name": "최승용",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 35,
+      "0.2": 36,
+      "0.3": 37
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "7a7488ed-99ac-5976-a5bb-5fa3730beea1",
+    "name": "소형준",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 12,
+      "0.2": 14,
+      "0.3": 14
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2ad0f03e-9323-5b10-b6b1-ddd83277e96e",
+    "name": "정현우",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 53,
+      "0.2": 53,
+      "0.3": 52
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "d298e763-a4a0-5c63-8dd2-e52cd7ed06ad",
+    "name": "윤영철",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 39,
+      "0.2": 39,
+      "0.3": 41
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2f3eb70d-2cfa-525b-a2d0-a82ee33e6091",
+    "name": "신민혁",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 41,
+      "0.2": 46,
+      "0.3": 47
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "cb525ccc-0c62-5571-837c-cfbe4b73a650",
+    "name": "이승현",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 50,
+      "0.2": 50,
+      "0.3": 51
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "9a4cca71-a375-5797-979c-33b78c325b3e",
+    "name": "오원석",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 25,
+      "0.2": 26,
+      "0.3": 29
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "db430597-7869-5851-8c4f-d88bb0ecd297",
+    "name": "나균안",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 27,
+      "0.2": 30,
+      "0.3": 33
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "ca81fa9c-fbea-5a81-b14a-c81355703c30",
+    "name": "목지훈",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 44,
+      "0.2": 47,
+      "0.3": 46
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "dc410417-7f0a-52be-b888-16e38ddc8fd1",
+    "name": "문동주",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 28,
+      "0.2": 28,
+      "0.3": 27
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2afb7130-3de0-51bf-987f-124f2184dfaa",
+    "name": "송승기",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 19,
+      "0.2": 20,
+      "0.3": 23
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "461d5995-4fc5-51a9-a826-f3e768a81699",
+    "name": "김도현",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 40,
+      "0.2": 42,
+      "0.3": 43
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "7d7f4e6a-398e-5fe2-b8e1-6a62a4a5d263",
+    "name": "원태인",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 9,
+      "0.2": 7,
+      "0.3": 7
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "05b2cb01-87a4-56ca-8bfc-4ef348092e68",
+    "name": "레예스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 29,
+      "0.2": 29,
+      "0.3": 28
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7b0c685c-d880-583b-be91-394c1866d00c",
+    "name": "화이트",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 8,
+      "0.2": 8,
+      "0.3": 10
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "a03735f6-9d06-5531-9847-7d285719d819",
+    "name": "김녹원",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 55,
+      "0.2": 55,
+      "0.3": 54
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "4bd9b2ed-d232-527a-9f46-8a1d4136390b",
+    "name": "이민석",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 42,
+      "0.2": 43,
+      "0.3": 44
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "060cfd90-cb20-570a-9794-1a749f0c94c2",
+    "name": "황준서",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 38,
+      "0.2": 37,
+      "0.3": 39
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "1f57eac5-1a74-5ef2-8a53-588a26f211c8",
+    "name": "최민석",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 33,
+      "0.2": 34,
+      "0.3": 35
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "1f62be42-ce14-55b7-b7a1-0b7135cd9980",
+    "name": "감보아",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 22,
+      "0.2": 21,
+      "0.3": 20
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "fb58f7ec-7b9a-58b1-8f6c-db8a51f943b7",
+    "name": "알칸타라",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 13,
+      "0.2": 12,
+      "0.3": 11
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2eba4b0c-3857-5cf4-883a-2b824d420971",
+    "name": "곽빈",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 30,
+      "0.2": 27,
+      "0.3": 25
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "71629da5-4438-5eef-91f6-88d7be54e547",
+    "name": "가라비토",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 15,
+      "0.2": 16,
+      "0.3": 16
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "77741525-385b-5faf-b9f1-47b877d12edc",
+    "name": "패트릭",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 23,
+      "0.2": 24,
+      "0.3": 24
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "05ae4cc1-5fb4-595e-a657-9cba5d77f347",
+    "name": "이의리",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 52,
+      "0.2": 51,
+      "0.3": 50
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "3ea1202f-cad9-5b78-aa9b-c97c4351eed9",
+    "name": "메르세데스",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 32,
+      "0.2": 31,
+      "0.3": 30
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "89a8bbff-c494-5426-a924-6c2b8590a8da",
+    "name": "톨허스트",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 21,
+      "0.2": 22,
+      "0.3": 21
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "7c7e0659-2ed0-5c20-9439-58a184ec6ff0",
+    "name": "벨라스케즈",
+    "season": "2025",
+    "role": "starter",
+    "ranks": {
+      "0.1": 49,
+      "0.2": 49,
+      "0.3": 48
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "928a5aa6-6ee8-58ee-833b-7077a1db27a5",
+    "name": "네일",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 7,
+      "0.2": 8,
+      "0.3": 9
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "7b0c685c-d880-583b-be91-394c1866d00c",
+    "name": "화이트",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 30,
+      "0.2": 30,
+      "0.3": 29
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2850c97b-4a9d-5426-91d7-2e4f459545d8",
+    "name": "사우어",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 46,
+      "0.2": 45,
+      "0.3": 45
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "8f2ee66f-3a11-580a-a74b-cec6c783d338",
+    "name": "치리노스",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 51,
+      "0.2": 51,
+      "0.3": 51
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "dcad13a9-98dc-50c7-ad02-5a06fa981140",
+    "name": "로드리게스",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 26,
+      "0.2": 25,
+      "0.3": 21
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "f1081f82-eff1-58a9-a048-671e3ad83e8e",
+    "name": "후라도",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 10,
+      "0.2": 7,
+      "0.3": 6
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "0889f957-616d-5383-bc65-2a122d2e457f",
+    "name": "구창모",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 22,
+      "0.2": 22,
+      "0.3": 25
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "fb58f7ec-7b9a-58b1-8f6c-db8a51f943b7",
+    "name": "알칸타라",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 12,
+      "0.2": 10,
+      "0.3": 8
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "e2f000b5-4c68-5fb7-99ce-37e375dc88c5",
+    "name": "배동현",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 59,
+      "0.2": 59,
+      "0.3": 59
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "0e40ed46-b316-541a-b19a-feb1106cdb14",
+    "name": "에르난데스",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 40,
+      "0.2": 41,
+      "0.3": 42
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "caf8e2e6-0698-5a07-ae68-2a473c5d15bd",
+    "name": "황동하",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 49,
+      "0.2": 50,
+      "0.3": 49
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "923c131a-278f-5261-8cd1-2bda7262d291",
+    "name": "김건우",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 61,
+      "0.2": 61,
+      "0.3": 61
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "7a7488ed-99ac-5976-a5bb-5fa3730beea1",
+    "name": "소형준",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 8,
+      "0.2": 9,
+      "0.3": 10
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "23bb3081-fb3c-5f52-ba0f-bd7094d3b532",
+    "name": "임찬규",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 37,
+      "0.2": 34,
+      "0.3": 33
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "1cfd76b0-17f4-5fb2-8a6c-cfb65d7a5a76",
+    "name": "비슬리",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 52,
+      "0.2": 46,
+      "0.3": 40
+    },
+    "rank_range": 12
+  },
+  {
+    "player_id": "2ff02bb3-deeb-5d47-ab01-5d3c3bd981f6",
+    "name": "최원태",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 43,
+      "0.2": 42,
+      "0.3": 44
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "2eba4b0c-3857-5cf4-883a-2b824d420971",
+    "name": "곽빈",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 1,
+      "0.2": 1,
+      "0.3": 1
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "4648c0f0-fcba-58f9-a338-b4b80a6e0738",
+    "name": "테일러",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 41,
+      "0.2": 39,
+      "0.3": 36
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "fd356625-f30c-57ab-bf6b-6a1fc4104c3f",
+    "name": "하영민",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 33,
+      "0.2": 32,
+      "0.3": 31
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "66a23528-914d-502a-9fec-7530081606fd",
+    "name": "전준표",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 31,
+      "0.2": 31,
+      "0.3": 34
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "140c7a5e-35e2-5c53-add1-86dab1c4e25d",
+    "name": "왕옌청",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 21,
+      "0.2": 20,
+      "0.3": 18
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "00586d2d-bdce-5c13-9190-1ed33c188ac2",
+    "name": "올러",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 5,
+      "0.2": 5,
+      "0.3": 7
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "89a8bbff-c494-5426-a924-6c2b8590a8da",
+    "name": "톨허스트",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 28,
+      "0.2": 28,
+      "0.3": 27
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "0847fa5c-fca6-593b-a650-713b9d3a9603",
+    "name": "보쉴리",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 16,
+      "0.2": 16,
+      "0.3": 15
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "4b2f8ae3-17c5-5da0-ae6c-82e503ef8310",
+    "name": "화이트",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 15,
+      "0.2": 12,
+      "0.3": 11
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "8116bb5c-726d-57d1-8ab8-1e9a555f0dcb",
+    "name": "박세웅",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 42,
+      "0.2": 40,
+      "0.3": 39
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "65c76693-1344-5cab-94ba-42588db98b8f",
+    "name": "토다",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 54,
+      "0.2": 54,
+      "0.3": 55
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "71ed890c-bd9d-5d28-b88e-83e30744dad3",
+    "name": "잭로그",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 29,
+      "0.2": 29,
+      "0.3": 28
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "1d31133b-05e2-5ad5-a164-65629dd7c425",
+    "name": "오러클린",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 45,
+      "0.2": 47,
+      "0.3": 50
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "840df2aa-c10e-5bd7-9440-9aadfd083c11",
+    "name": "베니지아노",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 57,
+      "0.2": 57,
+      "0.3": 56
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "dd57c4ac-2355-5937-b936-fcb98dcb9210",
+    "name": "양현종",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 32,
+      "0.2": 38,
+      "0.3": 41
+    },
+    "rank_range": 9
+  },
+  {
+    "player_id": "2afb7130-3de0-51bf-987f-124f2184dfaa",
+    "name": "송승기",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 53,
+      "0.2": 53,
+      "0.3": 53
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "712d654f-7ef8-5a51-8ec7-27e874854a49",
+    "name": "고영표",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 6,
+      "0.2": 6,
+      "0.3": 3
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "8ba9f462-e056-5834-8597-75be1030f661",
+    "name": "류현진",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 20,
+      "0.2": 21,
+      "0.3": 24
+    },
+    "rank_range": 4
+  },
+  {
+    "player_id": "db430597-7869-5851-8c4f-d88bb0ecd297",
+    "name": "나균안",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 25,
+      "0.2": 24,
+      "0.3": 19
+    },
+    "rank_range": 6
+  },
+  {
+    "player_id": "2f3eb70d-2cfa-525b-a2d0-a82ee33e6091",
+    "name": "신민혁",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 36,
+      "0.2": 37,
+      "0.3": 38
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "e59da3a9-02db-5015-94ad-eefb664509bf",
+    "name": "최승용",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 60,
+      "0.2": 60,
+      "0.3": 60
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "6d4dd511-0155-5cd7-b6a2-b2d41f1a8850",
+    "name": "양창섭",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 47,
+      "0.2": 48,
+      "0.3": 48
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "c9ed490c-5230-57e0-84c2-2a226b00b18d",
+    "name": "타케다",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 62,
+      "0.2": 62,
+      "0.3": 62
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "131d661c-b6ba-5c86-bee2-d857e996dfcc",
+    "name": "김태형",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 44,
+      "0.2": 44,
+      "0.3": 43
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "c684623a-d9d8-5571-b392-80db597889ee",
+    "name": "웰스",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 24,
+      "0.2": 26,
+      "0.3": 26
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "9a4cca71-a375-5797-979c-33b78c325b3e",
+    "name": "오원석",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 55,
+      "0.2": 55,
+      "0.3": 54
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "2b951fe3-3d93-5c7d-9b62-6aa28681d394",
+    "name": "김진욱",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 23,
+      "0.2": 23,
+      "0.3": 23
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "1f57eac5-1a74-5ef2-8a53-588a26f211c8",
+    "name": "최민석",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 9,
+      "0.2": 11,
+      "0.3": 12
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "cd4079f2-90c2-5b6e-b928-d77e92f6563d",
+    "name": "최민준",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 50,
+      "0.2": 52,
+      "0.3": 52
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "ccbe5636-e170-59ed-9bfe-c484c90d957f",
+    "name": "안우진",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 17,
+      "0.2": 18,
+      "0.3": 22
+    },
+    "rank_range": 5
+  },
+  {
+    "player_id": "7d7f4e6a-398e-5fe2-b8e1-6a62a4a5d263",
+    "name": "원태인",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 38,
+      "0.2": 36,
+      "0.3": 35
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "34ab2425-c30f-5faa-afad-465986d0420b",
+    "name": "벤자민",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 3,
+      "0.2": 3,
+      "0.3": 5
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "55739f8c-b76b-53e1-9a90-2c044c034522",
+    "name": "박준현",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 56,
+      "0.2": 56,
+      "0.3": 57
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "6f39d392-47ce-5807-b289-a5a7d449e2b5",
+    "name": "라일리",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 4,
+      "0.2": 4,
+      "0.3": 4
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "baa7b11b-2165-5f25-81b6-ca218e1304c9",
+    "name": "배제성",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 14,
+      "0.2": 15,
+      "0.3": 16
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "00b0ab49-391c-519f-8fd7-505cdf891d1c",
+    "name": "박준영",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 58,
+      "0.2": 58,
+      "0.3": 58
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "06a34576-843c-567f-8665-d1dd7ccd43af",
+    "name": "로젠버그",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 35,
+      "0.2": 35,
+      "0.3": 37
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "f77bdc92-8c20-5d8e-a023-bcff1dd2bfbf",
+    "name": "시라카와",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 39,
+      "0.2": 43,
+      "0.3": 46
+    },
+    "rank_range": 7
+  },
+  {
+    "player_id": "105d8ed1-073b-56c2-910e-62a599f196f0",
+    "name": "김민준",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 19,
+      "0.2": 19,
+      "0.3": 20
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "5ba0bf69-04de-59e2-a055-137aa05d2351",
+    "name": "해치",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 48,
+      "0.2": 49,
+      "0.3": 47
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "a96f98c3-0c22-5f4b-9020-583dc43d5a40",
+    "name": "로건",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 18,
+      "0.2": 17,
+      "0.3": 17
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "8710c767-b55c-5cf2-b157-da29f3b22fb2",
+    "name": "아빌라",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 2,
+      "0.2": 2,
+      "0.3": 2
+    },
+    "rank_range": 0
+  },
+  {
+    "player_id": "75fdc83b-c2ef-5287-b21f-9701b5a8496c",
+    "name": "페덱",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 13,
+      "0.2": 14,
+      "0.3": 14
+    },
+    "rank_range": 1
+  },
+  {
+    "player_id": "1a436c02-3b98-5099-8630-81329130bb68",
+    "name": "보스",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 34,
+      "0.2": 33,
+      "0.3": 32
+    },
+    "rank_range": 2
+  },
+  {
+    "player_id": "e0195405-1265-5d34-9fa4-e2728914898c",
+    "name": "카라스코",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 27,
+      "0.2": 27,
+      "0.3": 30
+    },
+    "rank_range": 3
+  },
+  {
+    "player_id": "0b575bfc-dbdd-59c6-a4d0-a4a95346a376",
+    "name": "대니엘",
+    "season": "2026",
+    "role": "starter",
+    "ranks": {
+      "0.1": 11,
+      "0.2": 13,
+      "0.3": 13
+    },
+    "rank_range": 2
+  }
+]

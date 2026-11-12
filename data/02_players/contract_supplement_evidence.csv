@@ -1,0 +1,33 @@
+﻿player_id,season,name,team,category,salary_amount,salary_currency,signing_bonus_amount,option_amount,transfer_fee_amount,salary_type,source_url,source_kind,note
+071017c9-91e2-55fe-904d-5b3b61f45192,2024,앤더슨,SK,foreign,570000,USD,,,,remaining_season_salary,https://www.yna.co.kr/view/AKR20240430162500007,club_announcement_reported_by_media,
+20c6f5c8-9062-5f14-a775-91f858f3b479,2024,디아즈,SS,foreign,50000,USD,,20000,100000,remaining_season_salary,https://www.imaeil.com/page/view/2024081416271869844,club_announcement_reported_by_media,
+242f6c73-0593-52c6-9d1f-26182f7af209,2024,요키시,NC,foreign,,,,,,,https://www.koreabaseball.com/MediaNews/News/Preview/View.aspx?bdSe=57616,KBO_hosted_news_or_preview,10만 달러 총액은 연봉 분리 불명확하여 미반영
+96acac35-4017-5dc9-879a-6dc98714b73a,2024,발라조빅,OB,foreign,,,,,,,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=463212,KBO_hosted_news_or_preview,25만 달러 총액은 연봉 분리 미확인
+a73db574-253c-584a-b3c8-151c82c3cdf1,2024,제러드,OB,foreign,,,,,,,https://news.mt.co.kr/mtview.php?no=202407240030778547O,club_announcement_reported_by_media,
+792b7f0d-119b-5c45-ad6c-30158bae2397,2024,바리아,HH,foreign,480000,USD,70000,,,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=444898,KBO_hosted_news_or_preview,
+c3ea9d22-5d83-59ad-9092-c2679c773859,2024,라우어,HT,foreign,300000,USD,50000,,,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=455572,KBO_hosted_news_or_preview,
+efa07cb2-1248-5208-8c41-c1caed07b01d,2024,에르난데스,LG,foreign,440000,USD,,,,remaining_season_salary,https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01207046638956488,club_announcement_reported_by_media,
+b100bb64-75c9-592e-a5e5-c5f5dba982b6,2024,카데나스,SS,foreign,,,,,,,https://mobile.newsis.com/view/NISX20240710_0002806093,club_announcement_reported_by_media,
+1f62be42-ce14-55b7-b7a1-0b7135cd9980,2025,감보아,LT,foreign,300000,USD,,30000,100000,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=485724,KBO_hosted_news_or_preview,
+71629da5-4438-5eef-91f6-88d7be54e547,2025,가라비토,SS,foreign,356666,USD,,,200000,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=492878,KBO_hosted_news_or_preview,
+7c7e0659-2ed0-5c20-9439-58a184ec6ff0,2025,벨라스케즈,LT,foreign,330000,USD,,,,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/Preview/View.aspx?bdSe=59844,KBO_hosted_news_or_preview,
+7cd88063-e1c4-5931-ab46-eb8d50d96f0c,2025,스티븐슨,KT,foreign,200000,USD,,,,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=500706,KBO_hosted_news_or_preview,
+77741525-385b-5faf-b9f1-47b877d12edc,2025,패트릭,KT,foreign,,,,,,,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=497586,KBO_hosted_news_or_preview,기사 연봉277000과 현재 프로필274000 불일치; 금액 보류
+89a8bbff-c494-5426-a924-6c2b8590a8da,2025,톨허스트,LG,foreign,,,,,,,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=506765,KBO_hosted_news_or_preview,
+3ea1202f-cad9-5b78-aa9b-c97c4351eed9,2025,메르세데스,WO,foreign,,,,,,,https://m.heroesbaseball.co.kr/story/heroesNews/view.do?num=22273,official_club_publication,공식 총액280000은 이적료 포함; 연봉 분리 불가
+fb58f7ec-7b9a-58b1-8f6c-db8a51f943b7,2025,알칸타라,WO,foreign,250000,USD,,150000,,remaining_season_salary,https://sports.news.nate.com/view/20250519n22181,club_announcement_reported_by_media,
+71ed890c-bd9d-5d28-b88e-83e30744dad3,2026,잭로그,OB,foreign,,,,,,,https://www.youtube.com/watch?v=AAfgKRAsN58,broadcaster_original_team_roster_description,KBS N SPORTS 2026-09-08 외국인 선수별 팀 명단 설명란 확인
+9bb1f942-a60a-5b28-b22f-05321880c137,2026,블레인,NC,foreign,,,,,,,https://www.youtube.com/watch?v=AAfgKRAsN58,broadcaster_original_team_roster_description,KBS N SPORTS 2026-09-08 외국인 선수별 팀 명단 설명란 확인
+a96f98c3-0c22-5f4b-9020-583dc43d5a40,2026,로건,KT,foreign,,,,,,,https://www.youtube.com/watch?v=AAfgKRAsN58,broadcaster_original_team_roster_description,KBS N SPORTS 2026-09-08 외국인 선수별 팀 명단 설명란 확인
+d436e2b3-a551-550e-907c-4e1c1ea1061a,2026,세베리노,OB,foreign,,,,,,,https://www.youtube.com/watch?v=AAfgKRAsN58,broadcaster_original_team_roster_description,KBS N SPORTS 2026-09-08 외국인 선수별 팀 명단 설명란 확인
+5ba0bf69-04de-59e2-a055-137aa05d2351,2026,해치,SK,foreign,,,,,,,https://www.youtube.com/watch?v=AAfgKRAsN58,broadcaster_original_team_roster_description,KBS N SPORTS 2026-09-08 외국인 선수별 팀 명단 설명란 확인
+8710c767-b55c-5cf2-b157-da29f3b22fb2,2026,아빌라,SK,foreign,,,,,,,https://www.youtube.com/watch?v=AAfgKRAsN58,broadcaster_original_team_roster_description,KBS N SPORTS 2026-09-08 외국인 선수별 팀 명단 설명란 확인
+06a34576-843c-567f-8665-d1dd7ccd43af,2026,로젠버그,WO,foreign,,,,,,,https://www.yna.co.kr/amp/view/AKR20260528113900007,club_announcement_reported_by_media,단기 계약 연장 포함; 총액을 시즌 연봉으로 합산하지 않음
+0b575bfc-dbdd-59c6-a4d0-a4a95346a376,2026,대니엘,KT,foreign,,,,,,,https://www.koreabaseball.com/MediaNews/News/Preview/View.aspx?bdSe=62022,KBO_hosted_news_or_preview,
+34ab2425-c30f-5faa-afad-465986d0420b,2026,벤자민,OB,foreign,,,,,,,https://www.yna.co.kr/view/AKR20260708147000007,club_announcement_reported_by_media,
+75fdc83b-c2ef-5287-b21f-9701b5a8496c,2026,페덱,SS,foreign,,,,,,,https://www.koreabaseball.com/MediaNews/News/Preview/View.aspx?bdSe=61792,KBO_hosted_news_or_preview,총액473333은 연봉 분리 미확인
+3f732bf9-482b-56b3-9981-dbdacef44c8d,2026,리오스,LG,foreign,350000,USD,,100000,,remaining_season_salary,https://web3.newspim.com/news/view/20260603000138,club_announcement_reported_by_media,
+e0195405-1265-5d34-9fa4-e2728914898c,2026,카라스코,LG,foreign,360000,USD,,,,remaining_season_salary,https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=542623,KBO_hosted_news_or_preview,
+b5556b03-2bd8-5597-81bb-717943e66f3c,2026,짐머맨,HH,foreign,300000,USD,70000,70000,,remaining_season_salary,https://web1.koreabaseball.com/MediaNews/News/Preview/View.aspx?bdSe=61894,KBO_hosted_news_or_preview,
+f9f012a1-78cd-5c5a-94ac-40b3ffb97dd9,2026,히우라,WO,foreign,,,,,,,https://heroesbaseball.co.kr/files/times.1/2026/06/05/a11979f9-16f1-468e-bddc-a75a6f7058fb.pdf,official_club_publication,구단 웹진 공식 영입 확인; 총액500000의 연봉 분리 보류
+f77bdc92-8c20-5d8e-a023-bcff1dd2bfbf,2026,시라카와,HT,asia_quota,,,,,,,https://m.newspim.com/news/view/20260529001159,club_announcement_reported_by_media,2024외국인과2026아시아쿼터 구분. 확정 영입 후 감독 인터뷰

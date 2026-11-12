@@ -1,0 +1,20 @@
+{
+  "version": "play-score-v2-risp",
+  "status": "experimental_validated_events",
+  "risp_rbi_hit": {"enabled": true, "weight": 2.0, "minimum_opportunities": 20, "prior_opportunities": 50},
+  "risp_run_prevention": {"enabled": true, "weight": 1.5, "minimum_opportunities": 20, "prior_opportunities": 50, "definition": "current_pitcher_records_out_without_run_on_non_error_PA; not_inherited_earned_run_assignment"},
+  "baseline": "same_season_role_pre_play_outs_runner_mask; fallback_to_season_role_when_stratum_under_20",
+  "minimum_baseline_stratum": 20,
+  "minimum_situation_PA_coverage": 0.95,
+  "minimum_batter_PA": 100,
+  "minimum_pitcher_outs": 90,
+  "base_weight": 0.8,
+  "context_weight": 0.2,
+  "sensitivity_context_weights": [0.1, 0.2, 0.3],
+  "minimum_salary_peer_count": 20,
+  "minimum_salary_peer_coverage": 0.8,
+  "career_groups_elapsed_years": [[0, 2], [3, 5], [6, 8], [9, 100]],
+  "cohort_nationality_and_primary_position": "unverified; public_ROI_tiers_blocked",
+  "missing_policy": "null_not_zero; unavailable_applicable_component_blocks_performance_score",
+  "tier_policy": "disabled_until_salary_coverage_and_career_position_cohorts_verified"
+}

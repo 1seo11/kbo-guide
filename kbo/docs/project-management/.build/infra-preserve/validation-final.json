@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "1ddc7f4f903cb44e9983cbb0d863bd2430a1ebc04250945d4b461707bfdb585c",
+  "byteCount": 1338076,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 4,
+    "relationship_part_count": 23,
+    "slide_count": 4,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "slide_count": 4,
+    "slide_size_in": [
+      10.8333,
+      7.5
+    ],
+    "warning_count": 2,
+    "warnings": [
+      {
+        "connector_id": "270",
+        "connector_z": 152,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "212",
+        "text_z": 106
+      },
+      {
+        "connector_id": "285",
+        "connector_z": 157,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "219",
+        "text_z": 113
+      }
+    ],
+    "exitCode": 0,
+    "findingCount": 0
+  },
+  "fontSelection": {
+    "basis": "unspecified",
+    "approvedFamilies": [],
+    "scriptFonts": {},
+    "referenceSha256": null,
+    "referenceFontsVerifiedInEncodedText": false
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 4,
+    "sha256": "1ddc7f4f903cb44e9983cbb0d863bd2430a1ebc04250945d4b461707bfdb585c",
+    "runtimeNodeModules": "C:/Users/user/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules",
+    "nodeExecutable": "C:\\Users\\user\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 3,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 2,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 3,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 4,
+        "table": 1
+      }
+    ],
+    "slide_count": 4,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 0,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "1ddc7f4f903cb44e9983cbb0d863bd2430a1ebc04250945d4b461707bfdb585c",
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 4,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "9906000,6858000",
+    "--require-native-table-slide",
+    "2",
+    "--require-native-table-slide",
+    "3",
+    "--require-native-table-slide",
+    "4",
+    "--cover-role",
+    "none",
+    "--expected-slide-count",
+    "4"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [],
+    "detectedChartCount": 0,
+    "targetApplication": null,
+    "sourceChartOwnersExplicitlyDeclared": false,
+    "validatorRan": false,
+    "passed": true
+  }
+}

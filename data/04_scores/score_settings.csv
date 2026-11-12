@@ -1,0 +1,6 @@
+﻿parameter,value,description
+context_weight,0.2,실력점수에서 상황점수 비중. 기본점수 비중은 1에서 이 값을 뺀 값
+score_center,50,표준화 점수 중심값
+score_scale,10,표준화 점수 배율
+minimum_context_coverage,0.95,상황 판정 검증 타석 비율 하한
+minimum_risp_opportunities,20,득점권 최소 기회 수

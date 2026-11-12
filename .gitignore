@@ -1,0 +1,18 @@
+# OS & IDE
+.DS_Store
+__MACOSX/
+Thumbs.db
+.idea/
+.vscode/
+*.pyc
+__pycache__/
+
+# 대용량 원천 수집 아카이브 및 50MB 초과 중간 산출물 제외 (GitHub 용량 제한 대응)
+data/90_archive/data-audit/*
+!data/90_archive/data-audit/play-score-prototype/
+data/90_archive/data-audit/play-score-prototype/two_strike_audit.jsonl
+data/02_players/contract_sources/
+data/02_players/defense_sources/
+data/03_curated_games/plate_appearances.csv
+data/03_curated_games/situation_events.csv
+파일목록_SHA256.csv

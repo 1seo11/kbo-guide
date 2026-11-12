@@ -1,0 +1,20 @@
+{
+  "version": "play-score-prototype-v1",
+  "status": "experimental_not_production",
+  "two_strike": {"weight": 1.5, "prior_opportunities": 50, "minimum_opportunities": 30, "success_outcomes": ["1B", "2B", "3B", "HR", "BB", "HBP"], "excluded": ["automatic_intentional_walk", "batter_change", "incomplete_sequence", "outcome_conflict"]},
+  "long_outing": {"weight": 3.0, "start_outs": 18, "full_bonus_outs": 21, "prior_starts": 5, "minimum_starts": 5, "roles": ["starter"]},
+  "risp_rbi_hit": {"weight": 2.0, "enabled": false, "reason": "requires_verified_pre_play_runners_and_RBI_events"},
+  "risp_run_prevention": {"weight": 1.5, "enabled": false, "reason": "requires_verified_pre_post_outs_runners_runs_and_pitcher_charge"},
+  "minimum_batter_PA": 100,
+  "minimum_verified_PA_coverage": 0.98,
+  "minimum_pitcher_outs": 90,
+  "base_weight": 0.8,
+  "context_weight": 0.2,
+  "sensitivity_context_weights": [0.1, 0.2, 0.3],
+  "minimum_salary_peer_count": 20,
+  "career_groups_elapsed_years": [[0, 2], [3, 5], [6, 8], [9, 100]],
+  "career_policy": "season_minus_join_year; foreign_player_status_must_be_verified_before_group_ranking",
+  "missing_component_policy": "null_not_zero; final_scores_and_tiers_disabled",
+  "base_batter": "(OPS - season_league_OPS) * PA; custom_volume_adjusted_index_not_WAR",
+  "base_pitcher": "role_league_ERA * outs / 27 - ER; custom_earned_run_index_not_WAR"
+}

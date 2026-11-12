@@ -1,0 +1,5 @@
+﻿check,status,count
+all_prior_audit_files_archived,passed,29778
+converted_CSV_every_value_matches_source,passed,442852
+player_season_team_score_keys,passed,2016
+files_verified_during_copy_and_inventory,passed,29866

@@ -1,0 +1,4 @@
+﻿contract_category,grouping,career_bands,verified_status_required
+domestic,elapsed_year_bands,0-2|3-5|6-8|9+,verified
+foreign,foreign_only,not_used,verified
+asia_quota,asia_quota_only,not_used,verified

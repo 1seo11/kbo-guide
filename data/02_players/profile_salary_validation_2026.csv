@@ -1,0 +1,6 @@
+﻿check,count,status
+historical_seasons_and_non_salary_fields_preserved,1765,passed
+source_hash_raw_amount_and_identity,591,passed
+current_salary_available,588,measured
+current_salary_missing,3,review_required
+domestic_career_year_missing,103,review_required

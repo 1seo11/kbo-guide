@@ -1,0 +1,25 @@
+spring:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: false
+  datasource:
+    url: "${DB_URL:jdbc:h2:file:./data/kbo}"
+    driver-class-name: org.h2.Driver
+    username: "${DB_USERNAME}"
+    password: "${DB_PASSWORD}"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+kbo:
+  community:
+    demo-enabled: ${KBO_COMMUNITY_DEMO_ENABLED:true}
+  security:
+    admin-signup-token: "${ADMIN_SIGNUP_TOKEN:}"
+  import:
+    season: ${KBO_IMPORT_SEASON:2025}
+    path: "${KBO_CSV_PATH:./seed/kbo_ppi_2025.csv}"

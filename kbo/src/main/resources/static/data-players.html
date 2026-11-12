@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>크보가이드 · KBO 선수 가성비·실력 티어</title>
+  <link rel="stylesheet" href="/data-players.css">
+  <script src="/data-players.js" defer></script>
+</head>
+<body>
+  <!-- 상단 네비게이션 & 실시간 검색바 -->
+  <nav class="ps-nav" aria-label="주 메뉴">
+    <div class="ps-nav-inner">
+      <div class="ps-brand-group">
+        <a class="brand" href="/">크보<span>가이드</span></a>
+        <div class="ps-nav-links">
+          <a href="/data-players.html" aria-current="page">선수 가성비·티어</a>
+          <a href="/">메인 홈</a>
+          <a href="/community.html">커뮤니티</a>
+          <a href="/account.html">내 계정</a>
+        </div>
+      </div>
+
+      <div class="ps-global-search" id="global-search-box">
+        <div class="ps-search-input-wrap">
+          <span class="ps-search-icon" aria-hidden="true">🔍</span>
+          <input
+            id="global-search-input"
+            type="search"
+            placeholder="선수 이름 또는 초성 즉시 검색 (예: 김도영, ㄱㄷㅇ, 원태인)  [ / ]"
+            maxlength="50"
+            autocomplete="off"
+            aria-label="선수 실시간 검색"
+          >
+          <kbd class="ps-search-kbd" title="단축키 /">/</kbd>
+        </div>
+        <div id="search-dropdown" class="ps-search-dropdown" hidden role="listbox" aria-label="검색 자동완성 결과"></div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ps-container">
+    <!-- 상단 타이틀 영역 -->
+    <header class="ps-header">
+      <div class="ps-hero-row">
+        <div>
+          <p class="eyebrow">2026 KBO SEASON · PLAYER TIER &amp; VALUE</p>
+          <h1>포지션별 가성비 · 실력 티어리스트</h1>
+          <p class="ps-subtitle">초성·포지션·구단별 실시간 필터링으로 선수를 탐색하고, 클릭해 상세 지표를 확인하세요.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- 상단 라인(역할·포지션·구단) 필터 바 -->
+    <section class="ps-filter-panel" aria-label="역할·포지션·구단 필터">
+      <form id="dataset-filters" hidden>
+        <input name="season" value="2026">
+        <input name="role" value="batter">
+        <input name="position" value="">
+        <input name="team" value="">
+        <input name="sort" value="value">
+        <input name="q" value="">
+        <input name="scoredOnly" type="checkbox" checked>
+      </form>
+
+      <div class="ps-filter-row">
+        <div class="ps-role-tabs" id="role-tabs" role="tablist" aria-label="선수 역할">
+          <button type="button" class="ps-role-btn active" data-role="batter">
+            <span class="role-icon">⚾</span>
+            <span>타자</span>
+            <small id="count-batter">-</small>
+          </button>
+          <button type="button" class="ps-role-btn" data-role="starter">
+            <span class="role-icon">🔥</span>
+            <span>선발투수</span>
+            <small id="count-starter">-</small>
+          </button>
+          <button type="button" class="ps-role-btn" data-role="reliever">
+            <span class="role-icon">🛡️</span>
+            <span>구원투수</span>
+            <small id="count-reliever">-</small>
+          </button>
+          <button type="button" class="ps-role-btn" data-role="all">
+            <span class="role-icon">🌟</span>
+            <span>전체 통합</span>
+            <small id="count-all">-</small>
+          </button>
+        </div>
+
+        <div class="ps-sort-switch" id="sort-tabs" role="group" aria-label="티어 기준 정렬">
+          <button type="button" class="ps-sort-btn active" data-sort="value">💎 가성비 티어 기준</button>
+          <button type="button" class="ps-sort-btn" data-sort="performance">⚡ 실력점수 티어 기준</button>
+        </div>
+      </div>
+
+      <!-- 포지션 아이콘 바 -->
+      <div class="ps-position-bar" id="position-tabs" aria-label="세부 포지션 필터">
+        <span class="filter-label">포지션</span>
+        <div class="ps-pill-group">
+          <button type="button" class="ps-pos-pill active" data-pos="">전체</button>
+          <button type="button" class="ps-pos-pill" data-pos="포수">포수 <small>C</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="1루수">1루수 <small>1B</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="2루수">2루수 <small>2B</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="3루수">3루수 <small>3B</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="유격수">유격수 <small>SS</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="좌익수">좌익수 <small>LF</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="중견수">중견수 <small>CF</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="우익수">우익수 <small>RF</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="지명타자">지명타자 <small>DH</small></button>
+          <button type="button" class="ps-pos-pill" data-pos="투수">투수 <small>P</small></button>
+        </div>
+      </div>
+
+      <!-- 구단 & 비교군 & 자격 필터 바 -->
+      <div class="ps-subfilter-bar">
+        <div class="ps-team-bar" id="team-tabs" aria-label="소속 구단 필터">
+          <span class="filter-label">구단</span>
+          <div class="ps-pill-group">
+            <button type="button" class="ps-team-pill active" data-team="">전체</button>
+            <button type="button" class="ps-team-pill" data-team="HT">KIA</button>
+            <button type="button" class="ps-team-pill" data-team="SS">삼성</button>
+            <button type="button" class="ps-team-pill" data-team="LG">LG</button>
+            <button type="button" class="ps-team-pill" data-team="OB">두산</button>
+            <button type="button" class="ps-team-pill" data-team="KT">KT</button>
+            <button type="button" class="ps-team-pill" data-team="SK">SSG</button>
+            <button type="button" class="ps-team-pill" data-team="LT">롯데</button>
+            <button type="button" class="ps-team-pill" data-team="HH">한화</button>
+            <button type="button" class="ps-team-pill" data-team="NC">NC</button>
+            <button type="button" class="ps-team-pill" data-team="WO">키움</button>
+          </div>
+        </div>
+
+        <div class="ps-extra-controls">
+          <label class="ps-select-label">
+            <span>비교군</span>
+            <select id="cohort-filter">
+              <option value="">전체 연차·선수군</option>
+              <option value="domestic_0-2">국내 0–2년차</option>
+              <option value="domestic_3-5">국내 3–5년차</option>
+              <option value="domestic_6-8">국내 6–8년차</option>
+              <option value="domestic_9+">국내 9년차 이상</option>
+              <option value="foreign">외국인 선수</option>
+              <option value="asia_quota">아시아쿼터</option>
+            </select>
+          </label>
+          <label class="ps-check-label">
+            <input id="scored-only-toggle" type="checkbox" checked>
+            <span>정규 평가 대상만 (250타석·30이닝↑)</span>
+          </label>
+          <label class="ps-check-label">
+            <input id="value-only-toggle" type="checkbox">
+            <span>가성비 산출 완료만</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 선택된 선수 상세 대시보드 -->
+    <section id="detail-section" class="ps-detail-section" hidden aria-label="선수 상세 분석 대시보드">
+      <div id="detail" tabindex="-1"></div>
+    </section>
+
+    <!-- 메인 2단 레이아웃: 좌측 선수 초상화 그리드 + 우측 티어 랭킹 테이블 -->
+    <div class="ps-workspace">
+      <!-- 좌측: 선수 초상화 그리드 + 초성/이름 즉시 검색 -->
+      <aside class="ps-champion-panel" aria-label="선수 초상화 빠른 탐색">
+        <div class="ps-panel-head">
+          <h2>선수 빠른 선택</h2>
+          <span id="grid-count" class="ps-count-badge">0명</span>
+        </div>
+
+        <div class="ps-local-search">
+          <input id="grid-search-input" type="search" placeholder="이름·초성 필터 (예: ㄱㄷㅇ)" maxlength="30" autocomplete="off">
+          <button id="grid-reset-btn" type="button" class="ps-mini-btn" title="필터 초기화">초기화</button>
+        </div>
+
+        <div class="ps-chosung-bar" id="chosung-bar" aria-label="초성 필터">
+          <button type="button" class="ps-chosung-btn active" data-chosung="">전체</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㄱ">ㄱ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㄴ">ㄴ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㄷ">ㄷ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㄹ">ㄹ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅁ">ㅁ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅂ">ㅂ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅅ">ㅅ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅇ">ㅇ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅈ">ㅈ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅊ">ㅊ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅋ">ㅋ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅌ">ㅌ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅍ">ㅍ</button>
+          <button type="button" class="ps-chosung-btn" data-chosung="ㅎ">ㅎ</button>
+        </div>
+
+        <div id="cards" class="ps-portrait-grid" role="list" aria-label="선수 초상화 그리드"></div>
+      </aside>
+
+      <!-- 우측: 티어 랭킹 테이블 -->
+      <section class="ps-tier-panel" aria-label="선수 가성비·실력 티어 순위표">
+        <div class="ps-tier-header">
+          <div>
+            <h2 id="table-title">2026 시즌 타자 가성비 티어 랭킹</h2>
+            <p id="results-status" class="ps-results-status" role="status" aria-live="polite">선수 목록을 불러오는 중…</p>
+          </div>
+          <!-- 티어 분포 칩 -->
+          <div id="tier-summary-bar" class="ps-tier-chips" aria-label="티어별 필터"></div>
+        </div>
+
+        <div class="ps-table-wrap">
+          <table class="ps-tier-table">
+            <thead>
+              <tr>
+                <th class="col-rank">순위</th>
+                <th class="col-player">선수 (구단 · 포지션)</th>
+                <th class="col-tier">티어</th>
+                <th class="col-value sortable" data-col="value">가성비 지수 <span class="sort-arrow">▼</span></th>
+                <th class="col-perf sortable" data-col="performance">실력점수 <span class="sort-arrow"></span></th>
+                <th class="col-adj sortable" data-col="adj">포지션 보정 실력 <span class="sort-arrow"></span></th>
+                <th class="col-salary sortable" data-col="salary">연봉 · 비교군 <span class="sort-arrow"></span></th>
+                <th class="col-pa sortable" data-col="pa">출전량 <span class="sort-arrow"></span></th>
+              </tr>
+            </thead>
+            <tbody id="tier-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <footer class="ps-footer">
+      <strong>크보가이드</strong>
+      <span>야구를 더 쉽게, 팬들과 더 가깝게.</span>
+    </footer>
+  </main>
+</body>
+</html>

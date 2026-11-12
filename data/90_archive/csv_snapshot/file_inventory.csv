@@ -1,0 +1,9 @@
+﻿file,rows,columns
+player_seasons.csv,1765,28
+player_season_teams.csv,1787,6
+career_evidence.csv,876,13
+position_observations.csv,3517,5
+official_metrics.csv,14068,6
+performance_inputs.csv,2016,24
+enrichment_queue.csv,6811,5
+score_settings.csv,5,3

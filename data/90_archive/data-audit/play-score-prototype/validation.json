@@ -1,0 +1,60 @@
+{
+  "checked_player_role_seasons": 2016,
+  "audited_PA": 169994,
+  "preview_groups": [
+    {
+      "season": "2024",
+      "role": "batter",
+      "preview_players": 138,
+      "max_rank_movement": 29,
+      "players_moving_10_or_more": 30
+    },
+    {
+      "season": "2024",
+      "role": "starter",
+      "preview_players": 64,
+      "max_rank_movement": 11,
+      "players_moving_10_or_more": 2
+    },
+    {
+      "season": "2025",
+      "role": "batter",
+      "preview_players": 154,
+      "max_rank_movement": 48,
+      "players_moving_10_or_more": 46
+    },
+    {
+      "season": "2025",
+      "role": "starter",
+      "preview_players": 57,
+      "max_rank_movement": 11,
+      "players_moving_10_or_more": 1
+    },
+    {
+      "season": "2026",
+      "role": "batter",
+      "preview_players": 149,
+      "max_rank_movement": 60,
+      "players_moving_10_or_more": 40
+    },
+    {
+      "season": "2026",
+      "role": "starter",
+      "preview_players": 62,
+      "max_rank_movement": 12,
+      "players_moving_10_or_more": 1
+    }
+  ],
+  "minimum_batter_preview_coverage": 0.9806763285024155,
+  "status": "passed",
+  "artifact_sha256": {
+    "pitcher_appearances.json": "abc3e431bc4b27b8bd24c22c011b789a4796b49b7e33319ed9a5845369f70bb3",
+    "player_scores.json": "d29017dab2bf2c9115a1f00468d179f08381576c95ea67a9982af69924ae2747",
+    "REPORT.md": "332f3562566348196425d6f2065e04c6573aacc524f85977d6c90c88a7ca2221",
+    "rules.json": "908e6666fb2bb66924e4ad87581c86efe5001431b7bc87b215e7de59c130238f",
+    "summary.json": "4d1fa94f5083b3cfe50cbec9b365d498c73daca4f490f929c8b05ed33e399e9c",
+    "two_strike_audit.jsonl": "edc3fe8e1dfd57124c98bb28c761e372d76da5fa60db30d6a76aad77e359a6a5",
+    "unlinked_official_rows.json": "e41cb0258285d536ad971baf7455a68210f81b2227dc65e63f2346a261745a9a",
+    "weight_sensitivity.json": "b78bbe9ec982f92b10925f8ae1f76b43e33465834d29cd1b284774d69d107778"
+  }
+}
