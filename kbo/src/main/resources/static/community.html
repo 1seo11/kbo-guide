@@ -7,21 +7,47 @@
   <link rel="stylesheet" href="/viewer.css">
   <link rel="stylesheet" href="/community.css">
   <script src="/community.js" defer></script>
+  <style id="shared-site-nav">
+/* All pages share the main page navigation. Keep page-specific styles scoped outside this bar. */
+.site-nav-bar { position:sticky; top:0; z-index:100; background:rgba(11,15,23,.92); backdrop-filter:blur(12px); border-bottom:1px solid #26334d; color:#f1f5f9; font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif; line-height:normal; }
+.site-nav-bar .site-nav { box-sizing:border-box; min-height:68px; display:flex; align-items:center; justify-content:space-between; max-width:1480px; margin:auto; padding:12px 24px; gap:20px; }
+.site-nav-bar a { color:inherit; text-decoration:none; }
+.site-nav-bar .brand { display:block; flex-shrink:0; font-size:24px; font-weight:900; letter-spacing:-1px; }
+.site-nav-bar .brand span { color:#38bdf8; }
+.site-nav-bar .brand small { display:block; font-size:8px; font-weight:900; letter-spacing:2px; color:#94a3b8; margin-top:3px; }
+.site-nav-bar .site-nav > div { display:flex; align-items:center; gap:24px; font-size:14px; font-weight:700; }
+.site-nav-bar .site-nav > div > a { white-space:nowrap; }
+.site-nav-bar .account-nav { padding:9px 14px; border:1px solid #26334d; background:#131a27; border-radius:7px; }
+.site-nav-bar a:hover { text-decoration:underline; text-underline-offset:6px; }
+.site-nav-bar a[aria-current="page"] { text-decoration:underline; text-decoration-color:#38bdf8; text-underline-offset:7px; }
+.site-nav-bar a:focus-visible { outline:2px solid #38bdf8; outline-offset:4px; border-radius:3px; }
+.player-search-toolbar { display:flex; justify-content:flex-end; margin:20px 0; }
+.player-search-toolbar .ps-global-search { width:100%; min-width:0; }
+#ranking-section { scroll-margin-top:160px; }
+@media(max-width:1000px) {
+ .site-nav-bar .site-nav { flex-wrap:wrap; gap:14px; }
+ .site-nav-bar .site-nav > div { flex-wrap:wrap; gap:12px 20px; }
+}
+@media(max-width:700px) {
+ .site-nav-bar .site-nav { padding:10px 14px; }
+ .site-nav-bar .site-nav > div { width:100%; font-size:13px; gap:12px 16px; }
+ .site-nav-bar .account-nav { padding:7px 10px; }
+}
+</style>
 </head>
 <body>
-  <nav class="ps-nav" aria-label="주 메뉴">
-    <div class="ps-nav-inner">
-      <div class="ps-brand-group">
-        <a class="brand" href="/">크보<span>가이드</span></a>
-        <div class="ps-nav-links">
-          <a href="/data-players.html">선수 가성비·티어</a>
-          <a href="/">메인 홈</a>
-          <a href="/community.html" aria-current="page">커뮤니티</a>
-          <a href="/account.html">내 계정</a>
-        </div>
-      </div>
+  <div class="site-nav-bar">
+  <nav class="site-nav" aria-label="주 메뉴">
+    <a class="brand" href="/">크보<span>가이드</span><small>KBO FAN GUIDE &amp; COMMUNITY</small></a>
+    <div>
+      <a href="/#match-prediction-section" style="color:#34d399">⚾ 승부예측 · 라인업</a>
+      <a href="/data-players.html" style="color:#38bdf8">선수 가성비·티어</a>
+      <a href="/community.html" aria-current="page">커뮤니티</a>
+      <a href="/manager.html" style="color:#a9ef70">감독 모드</a>
+      <a href="/account.html" class="account-nav">로그인 · 마이페이지</a>
     </div>
   </nav>
+</div>
 
   <main>
     <header>
