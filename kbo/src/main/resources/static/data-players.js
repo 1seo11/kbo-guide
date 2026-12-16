@@ -54,6 +54,7 @@ const state = {
   scoredOnly: true,
   valueOnly: false,
   selectedKey: null,     // `${player_id}:${season}:${role}`
+  standaloneDetail: false,
   seasonCache: new Map(),
   dropdownIndex: -1,
   dropdownMatches: []
@@ -592,17 +593,25 @@ function renderTierTable(entries) {
   });
 }
 
+function setStandaloneDetailMode(enabled) {
+  state.standaloneDetail = Boolean(enabled);
+  const headerEl = document.querySelector('.ps-header');
+  const filterEl = document.querySelector('.ps-filter-panel');
+  const workspaceEl = document.querySelector('.ps-workspace');
+  if (headerEl) headerEl.hidden = state.standaloneDetail;
+  if (filterEl) filterEl.hidden = state.standaloneDetail;
+  if (workspaceEl) workspaceEl.hidden = state.standaloneDetail;
+}
+
 /**
- * 선수 클릭 시 상세 분석 대시보드 표시
+ * 선수 클릭 시 상세 분석 대시보드만 단독 표시 (하단 가성비 순위 숨김)
  */
 async function selectPlayer(playerId, season = 2026, preferredRole = null) {
   const targetSeason = 2026;
   const roleToSelect = preferredRole || (state.role === 'all' ? 'batter' : state.role);
   state.selectedKey = `${playerId}:${targetSeason}:${roleToSelect}`;
 
-  const entries = getFilteredEntries();
-  renderPortraitGrid(entries);
-  renderTierTable(entries);
+  setStandaloneDetailMode(true);
 
   const detailSection = document.querySelector('#detail-section');
   const detailContainer = document.querySelector('#detail');
@@ -611,7 +620,7 @@ async function selectPlayer(playerId, season = 2026, preferredRole = null) {
   detailAbort = new AbortController();
 
   detailContainer.replaceChildren(el('p', '선수 상세 분석 데이터를 불러오는 중…'));
-  detailSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 
   try {
     const item = await apiGet(`/api/v1/dataset/players/${encodeURIComponent(playerId)}/${targetSeason}`, detailAbort.signal);
@@ -639,10 +648,13 @@ function renderPlayerDashboard(item, season, preferredRole) {
   const valueTier = computeTier(entryStub, 'value');
   const perfTier = computeTier(entryStub, 'performance');
 
-  // 상단 바: 역할 전환 (투타 겸업 등 복수 역할 시) + 닫기 버튼
+  const params = new URLSearchParams(window.location.search);
+  const fromLineup = params.get('from') === 'lineup' || Boolean(params.get('player'));
+
+  // 상단 바: 역할 전환 (투타 겸업 등 복수 역할 시) + 닫기/돌아가기 버튼
   const topBar = el('div', null, 'detail-top-bar');
   const leftBar = el('div', null, 'detail-season-switch');
-  leftBar.append(el('span', '2026 시즌 선수 상세 리포트', 'metric-sub'));
+  leftBar.append(el('span', '2026 시즌 선수 상세페이지', 'metric-sub'));
 
   if (availableRoles.length > 1) {
     for (const r of availableRoles) {
@@ -653,9 +665,18 @@ function renderPlayerDashboard(item, season, preferredRole) {
     }
   }
 
-  const closeBtn = el('button', '✕ 상세 분석 닫기', 'detail-close-btn');
+  const closeBtn = el(
+    'button',
+    fromLineup ? '← 승부예측 · 라인업으로 돌아가기' : '← 선수 목록으로 돌아가기',
+    'detail-close-btn'
+  );
   closeBtn.type = 'button';
   closeBtn.addEventListener('click', () => {
+    if (fromLineup) {
+      window.location.href = '/';
+      return;
+    }
+    setStandaloneDetailMode(false);
     document.querySelector('#detail-section').hidden = true;
     state.selectedKey = null;
     const entries = getFilteredEntries();
@@ -1155,14 +1176,18 @@ async function init() {
     document.querySelector('#global-search-input').value = urlQ;
   }
 
+  const urlPlayer = params.get('player');
+  if (urlPlayer) {
+    setStandaloneDetailMode(true);
+    selectPlayer(urlPlayer, 2026, urlRole || null);
+  }
+
   try {
     await loadSeasonEntries(2026);
-    renderAll();
-
-    const urlPlayer = params.get('player');
-    if (urlPlayer) {
-      selectPlayer(urlPlayer, 2026, urlRole || null);
-    } else if (urlQ) {
+    if (!state.standaloneDetail) {
+      renderAll();
+    }
+    if (!urlPlayer && urlQ) {
       updateGlobalSearchDropdown();
     }
   } catch (e) {
